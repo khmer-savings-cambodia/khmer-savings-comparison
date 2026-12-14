@@ -22,7 +22,7 @@
 @media(max-width:900px){.hero{margin:0;min-height:405px;padding:58px 28px 64px}}
 @media(max-width:620px){.hero{margin:0;min-height:420px;padding:50px 20px 54px;background-position:58% center}.hero h1{font-size:43px}.hero-text{max-width:380px}}
 .bank-strip{display:none!important}
-.note,footer{display:none!important}</style>
+.note,footer{display:none!important}.hero{min-height:320px!important;padding-top:38px!important;padding-bottom:42px!important}.account-logo{width:76px!important;height:36px!important;flex:0 0 76px!important}.hero-meta span:nth-of-type(-n+2),.hero-meta i,.result-count{display:none!important}</style>
 </head>
 <body>
   <header class="topbar">
@@ -1104,6 +1104,6 @@ document.querySelector('.hero-meta span').textContent=`${ACCOUNTS.length} accoun
 document.querySelectorAll('.hero-meta span')[1].textContent=`${banks.length} banks`;
 render();
 
-</script>
+document.getElementById('category-list').addEventListener('mouseover',e=>{const b=e.target.closest('.category-chip');if(!b)return;const c=b.textContent.trim();b.title=c==='Everyday access'?'Accounts for everyday money that you may need to deposit or withdraw at any time.':c==='Goal savings'?'Accounts for saving toward a target, usually by building your balance over time.':'';});</script>
 </body>
 </html>
