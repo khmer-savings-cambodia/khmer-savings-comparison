@@ -22,7 +22,7 @@
 @media(max-width:900px){.hero{margin:0;min-height:405px;padding:58px 28px 64px}}
 @media(max-width:620px){.hero{margin:0;min-height:420px;padding:50px 20px 54px;background-position:58% center}.hero h1{font-size:43px}.hero-text{max-width:380px}}
 .bank-strip{display:none!important}
-.note,footer{display:none!important}.hero{min-height:320px!important;padding-top:38px!important;padding-bottom:42px!important}.account-logo{width:76px!important;height:36px!important;flex:0 0 76px!important}.hero-meta span:nth-of-type(-n+2),.hero-meta i,.result-count{display:none!important}</style>
+.note,footer{display:none!important}.hero{min-height:320px!important;padding-top:38px!important;padding-bottom:42px!important}.account-logo{width:76px!important;height:36px!important;flex:0 0 76px!important}.hero-meta span:nth-of-type(-n+2),.hero-meta i,.result-count{display:none!important}.category-description{min-height:18px;margin:-10px 0 18px;color:#68766e;font-size:12px;line-height:1.5}</style>
 </head>
 <body>
   <header class="topbar">
@@ -43,7 +43,7 @@
     <section class="bank-strip" aria-label="Banks included"><div class="bank-strip-label">BANKS IN THIS COMPARISON</div><div id="bank-strip" class="bank-strip-logos"></div></section>
     <section class="content-section" aria-labelledby="explore-title">
       <div class="section-heading"><div><div class="eyebrow">YOUR OPTIONS</div><h2 id="explore-title">Explore accounts</h2></div><div class="result-count" id="result-count" aria-live="polite"></div></div>
-      <nav class="category-list" id="category-list" aria-label="Account category"></nav>
+      <nav class="category-list" id="category-list" aria-label="Account category"></nav><p id="category-description" class="category-description" aria-live="polite">Browse all listed savings and deposit accounts.</p>
       <div class="filters">
         <label class="search-box"><span class="sr-only">Search accounts</span><span class="search-icon">⌕</span><input id="search" type="search" placeholder="Search accounts or features…"></label>
         <label class="select-wrap"><span class="sr-only">Filter by bank</span><select id="bank"><option value="all">All banks</option></select></label>
@@ -1104,6 +1104,6 @@ document.querySelector('.hero-meta span').textContent=`${ACCOUNTS.length} accoun
 document.querySelectorAll('.hero-meta span')[1].textContent=`${banks.length} banks`;
 render();
 
-document.getElementById('category-list').addEventListener('mouseover',e=>{const b=e.target.closest('.category-chip');if(!b)return;const descriptions={'Everyday access':'Accounts for everyday money you may need to deposit or withdraw at any time.','Goal savings':'Accounts for saving toward a target, usually by building your balance over time.','Youth & family':'Accounts designed for children, young people, or families, often with age or guardian requirements.','Term & committed':'Accounts where money is kept for an agreed period; early withdrawal may reduce interest or have conditions.','Notice & restricted':'Accounts that limit access, require advance notice, or have specific withdrawal conditions.','Special purpose':'Accounts created for a particular goal or use, such as education, charity, or another specific need.'};b.title=descriptions[b.textContent.trim()]||'';});</script>
+document.getElementById('category-list').addEventListener('mouseover',e=>{const b=e.target.closest('.category-chip');if(!b)return;const descriptions={'Everyday access':'Accounts for everyday money you may need to deposit or withdraw at any time.','Goal savings':'Accounts for saving toward a target, usually by building your balance over time.','Youth & family':'Accounts designed for children, young people, or families, often with age or guardian requirements.','Term & committed':'Accounts where money is kept for an agreed period; early withdrawal may reduce interest or have conditions.','Notice & restricted':'Accounts that limit access, require advance notice, or have specific withdrawal conditions.','Special purpose':'Accounts created for a particular goal or use, such as education, charity, or another specific need.'};b.title=descriptions[b.textContent.trim()]||'';});const categoryExplanations={'Everyday access':'Accounts for everyday money you may need to deposit or withdraw at any time.','Goal savings':'Accounts for saving toward a target, usually by building your balance over time.','Youth & family':'Accounts designed for children, young people, or families, often with age or guardian requirements.','Term & committed':'Accounts where money is kept for an agreed period; early withdrawal may reduce interest or have conditions.','Notice & restricted':'Accounts that limit access, require advance notice, or have specific withdrawal conditions.','Special purpose':'Accounts created for a particular goal or use, such as education, charity, or another specific need.'};document.getElementById('category-list').addEventListener('click',e=>{const category=e.target.closest('.category-chip')?.textContent.trim();if(category)document.getElementById('category-description').textContent=categoryExplanations[category]||'';});</script>
 </body>
 </html>
