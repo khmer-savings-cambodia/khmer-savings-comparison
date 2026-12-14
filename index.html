@@ -1104,6 +1104,6 @@ document.querySelector('.hero-meta span').textContent=`${ACCOUNTS.length} accoun
 document.querySelectorAll('.hero-meta span')[1].textContent=`${banks.length} banks`;
 render();
 
-document.getElementById('category-list').addEventListener('mouseover',e=>{const b=e.target.closest('.category-chip');if(!b)return;const c=b.textContent.trim();b.title=c==='Everyday access'?'Accounts for everyday money that you may need to deposit or withdraw at any time.':c==='Goal savings'?'Accounts for saving toward a target, usually by building your balance over time.':'';});</script>
+document.getElementById('category-list').addEventListener('mouseover',e=>{const b=e.target.closest('.category-chip');if(!b)return;const descriptions={'Everyday access':'Accounts for everyday money you may need to deposit or withdraw at any time.','Goal savings':'Accounts for saving toward a target, usually by building your balance over time.','Youth & family':'Accounts designed for children, young people, or families, often with age or guardian requirements.','Term & committed':'Accounts where money is kept for an agreed period; early withdrawal may reduce interest or have conditions.','Notice & restricted':'Accounts that limit access, require advance notice, or have specific withdrawal conditions.','Special purpose':'Accounts created for a particular goal or use, such as education, charity, or another specific need.'};b.title=descriptions[b.textContent.trim()]||'';});</script>
 </body>
 </html>
