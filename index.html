@@ -1,0 +1,1110 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f7f4">
+  <title>Khmer Savings — Compare bank accounts</title>
+  <style>
+:root{--ink:#172c27;--muted:#75827b;--green:#235f49;--green-dark:#174c3a;--lime:#d9ed92;--cream:#f6f7f4;--line:#e8ebe5;--white:#fff;--shadow:0 12px 36px rgba(27,48,39,.065)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:'DM Sans',sans-serif;-webkit-font-smoothing:antialiased}.topbar{height:76px;padding:0 max(calc((100vw - 1160px)/2),28px);display:flex;align-items:center;justify-content:space-between;background:var(--cream);border-bottom:1px solid #e9ece6}.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font-family:Manrope,sans-serif;font-size:12px;font-weight:800;letter-spacing:.12em}.brand-mark{width:31px;height:31px;background:var(--green);color:#fff;border-radius:50% 50% 50% 10px;display:grid;place-items:center;font-family:Georgia,serif;font-size:17px;font-weight:400;letter-spacing:0}.brand-light{font-weight:500;color:#66766e;margin-left:3px}.top-note{font-size:10px;letter-spacing:.14em;color:#617169;font-weight:700;display:flex;align-items:center;gap:9px}.live-dot{height:7px;width:7px;border-radius:50%;background:#9dbd5a;box-shadow:0 0 0 4px #e9efd9}.hero{max-width:1160px;margin:0 auto;padding:68px 0 76px;display:grid;grid-template-columns:1fr 1fr;align-items:center;min-height:402px}.eyebrow{color:#718169;font-size:10px;letter-spacing:.17em;font-weight:700}.hero h1{font-family:Manrope,sans-serif;font-size:clamp(40px,5vw,61px);line-height:1.1;letter-spacing:-.055em;margin:19px 0 18px;font-weight:600}.hero h1 em{font-family:Georgia,serif;color:var(--green);font-weight:400}.hero-text{max-width:450px;color:#64736b;line-height:1.7;font-size:14px;margin:0}.hero-meta{display:flex;align-items:center;gap:13px;margin-top:28px;font-size:11px;color:#586b60;font-weight:600}.hero-meta i{height:3px;width:3px;background:#acb5ac;border-radius:50%}.hero-art{height:270px;position:relative;overflow:hidden;border-radius:48% 8px 8px 8px;background:#e5eddb;margin-left:30px}.sun{width:205px;height:205px;border-radius:50%;background:#d2e4bc;position:absolute;right:63px;top:25px}.orbit{position:absolute;border:1px solid rgba(64,107,78,.22);border-radius:50%;transform:rotate(-28deg)}.orbit-a{width:410px;height:160px;right:-29px;top:75px}.orbit-b{width:380px;height:130px;right:-4px;top:99px}.coin{position:absolute;z-index:2;display:grid;place-items:center;border-radius:50%;box-shadow:0 8px 15px #51715726;font-family:Georgia,serif}.coin-one{width:61px;height:61px;right:128px;top:68px;background:#f4d683;color:#8b6921;font-size:30px}.coin-two{width:44px;height:44px;right:54px;top:165px;background:#fff8e2;color:#8a6a29;font-size:22px}.growth{position:absolute;bottom:0;left:52px;height:107px;display:flex;gap:12px;align-items:end}.growth div{width:28px;border-radius:5px 5px 0 0;background:#94b27d}.growth div:nth-child(1){height:31px;opacity:.55}.growth div:nth-child(2){height:52px;opacity:.68}.growth div:nth-child(3){height:76px;opacity:.82}.growth div:nth-child(4){height:105px;background:#477b54}.growth span{position:absolute;width:120px;height:50px;border-top:2px solid #477b54;transform:rotate(-28deg);top:0;left:40px;border-radius:50%}.art-label{position:absolute;right:22px;bottom:20px;font-family:Georgia,serif;color:#45634c;font-size:14px;line-height:1.35;text-align:right}.content-section{background:#fff;padding:61px max(calc((100vw - 1160px)/2),28px) 72px}.section-heading{display:flex;justify-content:space-between;align-items:end}.section-heading h2{font:600 30px Manrope,sans-serif;letter-spacing:-.04em;margin:8px 0 0}.result-count{font-size:12px;color:var(--muted);padding-bottom:6px}.category-list{display:flex;gap:8px;flex-wrap:wrap;margin:30px 0 22px}.category-chip{border:1px solid var(--line);background:#fff;border-radius:999px;padding:10px 15px;color:#5e6f65;font:600 11px 'DM Sans',sans-serif;cursor:pointer;transition:.2s}.category-chip:hover{border-color:#b5c9ad;color:var(--green)}.category-chip.active{background:var(--green);border-color:var(--green);color:#fff}.filters{display:flex;gap:10px;margin-bottom:24px}.search-box,.select-wrap{height:43px;border:1px solid var(--line);border-radius:7px;background:#fff;display:flex;align-items:center}.search-box{flex:1;max-width:460px;padding:0 13px;gap:8px}.search-icon{color:#87948c;font-size:22px;line-height:1;transform:rotate(-20deg)}.search-box input{border:0;outline:0;width:100%;font:12px 'DM Sans',sans-serif;color:var(--ink);background:transparent}.search-box input::placeholder{color:#a0aaa3}.select-wrap select{height:100%;border:0;outline:0;background:transparent;padding:0 33px 0 13px;color:#53655b;font:600 11px 'DM Sans',sans-serif;cursor:pointer}.account-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.account-card{border:1px solid var(--line);border-radius:9px;padding:20px 19px 17px;background:#fff;min-height:215px;display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s,border-color .2s}.account-card:hover{transform:translateY(-3px);box-shadow:var(--shadow);border-color:#dce5d8}.card-top{display:flex;align-items:center;justify-content:space-between;gap:8px}.bank-name{font-size:10px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#75867c}.category-tag{font-size:9px;color:#5c795f;background:#f0f5e9;border-radius:99px;padding:6px 8px;white-space:nowrap}.account-card h3{font:700 16px Manrope,sans-serif;letter-spacing:-.025em;margin:17px 0 13px}.rates{display:flex;gap:8px}.rate-box{background:#f7f8f5;border-radius:6px;padding:9px 11px;flex:1}.rate-currency{display:block;text-transform:uppercase;letter-spacing:.1em;font-size:8px;color:#88938c;font-weight:700;margin-bottom:4px}.rate-value{font:700 17px Manrope,sans-serif;color:var(--green)}.rate-value small{font:500 9px 'DM Sans',sans-serif;color:#78867d}.card-description{color:#68766e;font-size:11px;line-height:1.55;margin:13px 0 14px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;white-space:pre-line}.detail-toggle{margin-top:auto;align-self:flex-start;border:0;background:transparent;color:var(--green);font:700 10px 'DM Sans',sans-serif;cursor:pointer;padding:4px 0}.detail-toggle:hover{text-decoration:underline}.account-card.expanded .card-description{-webkit-line-clamp:unset;display:block}.empty-state{text-align:center;padding:65px 15px;color:#68766e}.empty-icon{font-size:30px;color:#9aab9c}.empty-state h3{color:var(--ink);font:600 19px Manrope,sans-serif;margin:10px 0 5px}.empty-state p{font-size:12px}.text-button{border:0;background:transparent;color:var(--green);font-weight:700;cursor:pointer}.note{max-width:1160px;margin:0 auto;padding:35px 0 42px;display:flex;gap:14px;align-items:flex-start}.note-icon{width:21px;height:21px;flex:0 0 21px;border:1px solid #98a993;border-radius:50%;display:grid;place-items:center;color:#6c816c;font:italic 13px Georgia,serif}.note p{font-size:10px;line-height:1.65;color:#76837b;margin:0;max-width:800px}.note strong{font-size:11px;color:#46584d}footer{height:76px;border-top:1px solid #e7ebe5;padding:0 max(calc((100vw - 1160px)/2),28px);display:flex;align-items:center;justify-content:space-between;color:#819087;font-size:10px}.footer-brand{font-size:10px}.footer-brand .brand-mark{width:25px;height:25px;font-size:14px}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+@media(max-width:900px){.hero,.note{margin-left:28px;margin-right:28px}.hero{padding:48px 0 55px}.account-grid{grid-template-columns:repeat(2,1fr)}.content-section{padding-left:28px;padding-right:28px}}
+@media(max-width:620px){.topbar{height:64px;padding:0 20px}.top-note{font-size:8px}.hero{margin:0 20px;grid-template-columns:1fr;padding:48px 0 43px;gap:30px}.hero h1{font-size:46px}.hero-art{margin:0;height:225px}.sun{width:170px;height:170px;right:45px;top:19px}.coin-one{right:103px;top:58px}.content-section{padding:43px 20px 52px}.section-heading h2{font-size:26px}.category-list{flex-wrap:nowrap;overflow-x:auto;padding-bottom:5px;margin:23px -20px 18px;padding-left:20px;padding-right:20px}.category-chip{flex:0 0 auto}.filters{display:grid;grid-template-columns:1fr 1fr}.search-box{grid-column:1/3;max-width:none}.select-wrap select{width:100%;padding-right:4px}.account-grid{grid-template-columns:1fr}.account-card{min-height:200px}.note{margin:0 20px;padding:27px 0 33px}footer{padding:0 20px}.footer-brand{font-size:9px}footer>span{font-size:9px}}
+
+.card-summary{font-size:11px;line-height:1.55;color:#455d4c;margin:12px 0 7px;font-weight:600}.rate-date{font-size:9px;color:#8a968d;margin-top:9px}.card-description{display:none;color:#68766e;font-size:11px;line-height:1.6;margin:7px 0 12px;white-space:pre-line}.account-card.expanded .card-description{display:block}.account-card.expanded{min-height:215px}
+.bank-strip{max-width:1160px;margin:-22px auto 28px;padding:15px 18px;border:1px solid var(--line);border-radius:9px;background:#fff;display:flex;align-items:center;justify-content:space-between;gap:16px}.bank-strip-label{font-size:9px;color:#89958d;font-weight:700;letter-spacing:.13em;white-space:nowrap}.bank-strip-logos{display:flex;justify-content:space-between;align-items:center;gap:18px;flex:1}.bank-brand-pill{display:flex;align-items:center;gap:8px;color:#52635a;font-size:10px;font-weight:700;white-space:nowrap}.bank-strip-logo{width:78px;height:35px;object-fit:contain}.bank-strip-logo[src*="canadia"]{object-fit:cover;object-position:center}.bank-identity{display:flex;align-items:center;gap:7px;min-width:0}.account-logo{width:54px;height:24px;object-fit:contain;flex:0 0 54px}.account-logo[src*="canadia"]{object-fit:cover;object-position:center}.bank-name{white-space:nowrap}.card-top{gap:5px}.category-tag{max-width:120px;overflow:hidden;text-overflow:ellipsis}
+@media(max-width:900px){.bank-strip{margin-left:28px;margin-right:28px;flex-wrap:wrap}.bank-strip-logos{flex-wrap:wrap;justify-content:flex-start;gap:14px 22px}}
+@media(max-width:620px){.bank-strip{margin:-14px 20px 20px;padding:14px;display:block}.bank-strip-label{display:block;margin-bottom:10px}.bank-strip-logos{gap:12px 15px}.bank-brand-pill{font-size:9px}.bank-strip-logo{width:55px;height:28px}.account-logo{width:44px;flex-basis:44px}.category-tag{max-width:98px}}
+
+
+/* Phnom Penh riverfront hero background */
+.hero{max-width:none;margin:0;min-height:430px;grid-template-columns:minmax(0,1fr);padding:68px max(calc((100vw - 1160px)/2),28px) 76px;position:relative;overflow:hidden;color:#fff;background-color:#23473e;background-image:linear-gradient(90deg,rgba(13,39,33,.82) 0%,rgba(13,39,33,.62) 43%,rgba(13,39,33,.16) 100%),url("phnom-penh-background.png");background-size:cover;background-position:center 56%}.hero-copy{position:relative;z-index:1;max-width:555px}.hero .eyebrow{color:#e3edbd}.hero h1{color:#fff}.hero h1 em{color:#d9ed92}.hero-text{color:rgba(255,255,255,.91)}.hero-meta{color:#f3f5ef}.hero-meta i{background:rgba(255,255,255,.72)}.hero-art{display:none}
+@media(max-width:900px){.hero{margin:0;min-height:405px;padding:58px 28px 64px}}
+@media(max-width:620px){.hero{margin:0;min-height:420px;padding:50px 20px 54px;background-position:58% center}.hero h1{font-size:43px}.hero-text{max-width:380px}}
+.bank-strip{display:none!important}
+</style>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#top" aria-label="Khmer Savings home"><span class="brand-mark">K</span><span>KHMER<span class="brand-light">SAVINGS</span></span></a>
+    <span class="top-note"><span class="live-dot"></span> BANK COMPARISON · 5 BANKS</span>
+  </header>
+  <main id="top">
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow">SAVE WITH A CLEARER PICTURE</div>
+        <h1>Find the account<br>that fits <em>your plans.</em></h1>
+        <p class="hero-text">Compare savings and deposit accounts by the way you want to save. See rates in KHR and USD, then explore the details.</p>
+        <div class="hero-meta"><span>20 accounts</span><i></i><span>2 banks</span><i></i><span>KHR & USD</span></div>
+      </div>
+      <div class="hero-art" aria-hidden="true"><div class="sun"></div><div class="orbit orbit-a"></div><div class="orbit orbit-b"></div><div class="coin coin-one">៛</div><div class="coin coin-two">$</div><div class="growth"><div></div><div></div><div></div><div></div><span></span></div><div class="art-label">A little saved<br>goes a long way.</div></div>
+    </section>
+
+    <section class="bank-strip" aria-label="Banks included"><div class="bank-strip-label">BANKS IN THIS COMPARISON</div><div id="bank-strip" class="bank-strip-logos"></div></section>
+    <section class="content-section" aria-labelledby="explore-title">
+      <div class="section-heading"><div><div class="eyebrow">YOUR OPTIONS</div><h2 id="explore-title">Explore accounts</h2></div><div class="result-count" id="result-count" aria-live="polite"></div></div>
+      <nav class="category-list" id="category-list" aria-label="Account category"></nav>
+      <div class="filters">
+        <label class="search-box"><span class="sr-only">Search accounts</span><span class="search-icon">⌕</span><input id="search" type="search" placeholder="Search accounts or features…"></label>
+        <label class="select-wrap"><span class="sr-only">Filter by bank</span><select id="bank"><option value="all">All banks</option></select></label>
+        <label class="select-wrap"><span class="sr-only">Sort accounts</span><select id="sort"><option value="rate">Highest rate first</option><option value="name">Account name</option><option value="bank">Bank name</option></select></label>
+      </div>
+      <div class="account-grid" id="account-grid"></div>
+      <div class="empty-state" id="empty-state" hidden><div class="empty-icon">⌕</div><h3>No matching accounts</h3><p>Try another category or clear your search.</p><button id="clear-filters" class="text-button">Clear filters</button></div>
+    </section>
+    <section class="note"><div class="note-icon">i</div><p><strong>About these rates</strong><br>This page is rebuilt from the “new” sheet in the shared workbook. Dates appear only where the sheet provides them. Rates and terms may depend on balance, term, eligibility, or other conditions, so confirm current details with the bank before opening an account.</p></section>
+  </main>
+  <footer><a class="brand footer-brand" href="#top"><span class="brand-mark">K</span><span>KHMER<span class="brand-light">SAVINGS</span></span></a><span>Compare thoughtfully. Save confidently.</span></footer>
+  
+  <script>
+window.ACCOUNTS = [
+  {
+    "bank": "Woori bank",
+    "name": "Quick Account",
+    "khr": 0.03,
+    "usd": 0.03,
+    "date": "28-10-2026",
+    "summary": "Customer can deposit & withdrawal any time",
+    "description": "Initial deposit not require, withdrawal any time. Customer can debit transection $3000 per day. Customer can credit transection $10,000 per transection and $50,000 per day.",
+    "sourceCategory": "In and out account",
+    "category": "Everyday access"
+  },
+  {
+    "bank": "Woori bank",
+    "name": "Current Account",
+    "khr": 0.01,
+    "usd": 0.01,
+    "date": "28-10-2026",
+    "summary": "Customer can payment by cash or cheaque.",
+    "description": "Minimum Ongoing Balance for Current Account Regular\r\nKHR 20,000 or USD 5 for Individual Customer\r\nKHR 200,000 or USD 50 for Corporate Customer.     To create choices for customer for payment by Cash or Cheque. ≤ USD 10,000 rate 0.50%. > USD 10,000 - USD 50,000 rate 0.75%. > USD 50,000 rate 1%. Minimum Ongoing Balance for Current Account Regular\r\nKHR 20,000 or USD 5 for Individual Customer. Cheque Book USD 5 per book (25 leaves).",
+    "sourceCategory": "In & out account with cheque",
+    "category": "Everyday access"
+  },
+  {
+    "bank": "Woori bank",
+    "name": "Current Account Plus",
+    "khr": 0.02,
+    "usd": 0.02,
+    "date": "28-10-2026",
+    "summary": "Customer can payment by cash or cheaque and receive more interest when balance more than $50,000.00",
+    "description": "Minimum Ongoing Balance for Current Account Plus\r\nKHR 400,000 or USD 100 for Individual Customer\r\nKHR 2,000,000 or USD 500 for Corporate Customer. ≤ USD 10,000 rate 1.5%. > USD 10,000 - USD 50,000 rate 1.75%. > USD 50,000 rate 2%",
+    "sourceCategory": "In & out account with cheque",
+    "category": "Everyday access"
+  },
+  {
+    "bank": "Woori bank",
+    "name": "Hope Savings Account",
+    "khr": 0.03,
+    "usd": 0.03,
+    "date": "28-10-2026",
+    "summary": "Interest is calculated from the first day opening account until with withdrawal date.",
+    "description": "Interest is calculated from the first day opening account until with withdrawal date. You can have more than one deposit. Get ATM free of charge.",
+    "sourceCategory": "In & Out account",
+    "category": "Everyday access"
+  },
+  {
+    "bank": "Woori bank",
+    "name": "Savings Account Plus",
+    "khr": 0.035,
+    "usd": 0.035,
+    "date": "28-10-2026",
+    "summary": "Outstanding balance more than $50,000.00",
+    "description": "Deposit or withdrawal anytime.Interest is calculated daily and paid monthly. ≤ USD 10,000 rate 3%. > USD 10,000 – USD 50,000 rate 3.25%. > USD 50,000 rate 3.50%",
+    "sourceCategory": "In and out account",
+    "category": "Everyday access"
+  },
+  {
+    "bank": "Woori bank",
+    "name": "Best Junior Account",
+    "khr": 0.035,
+    "usd": 0.035,
+    "date": "28-10-2026",
+    "summary": "Outstanding balance more than $50,000.00 joint account with parents.",
+    "description": "Initial deposit not require. Individual​ Customer ( 10 to 17 years old).Assist parent/guardian fully monitor and control their children’s habit of financial management through Woori Bank mobile. ≤ USD 10,000 rate 3%. > USD 10,000 – USD 50,000 rate 3.25%. > USD 50,000 rate 3.50%",
+    "sourceCategory": "In and out account",
+    "category": "Youth & family"
+  },
+  {
+    "bank": "Woori bank",
+    "name": "High Five Savings Account",
+    "khr": 0.05,
+    "usd": 0.05,
+    "date": "28-10-2026",
+    "summary": "Receive 5% unless account balance ≤$555",
+    "description": "Deposit or withdrawal anytime.Initial deposit not require. Interest Rate 5% per annum will be applied for account balance ≤$555 or KHR 2,220,000. For the excess account balance after $555 or KHR 2,220,000, will be applied with interest rate 1% per annum. Interest is calculated daily and paid monthly",
+    "sourceCategory": "In and out account",
+    "category": "Everyday access"
+  },
+  {
+    "bank": "Woori bank",
+    "name": "SOBOROS Deposit Account",
+    "khr": 0.0535,
+    "usd": 0.0395,
+    "date": "28-10-2026",
+    "summary": "customers can choose their preferred charity organizations that are Woori Bank partners to donate",
+    "description": "Minimum initial $25, withdrawal at maturity date.  SOBOROS Deposit Account allows customers to choose their preferred charity organizations that are Woori Bank partners. Woori Bank will cover the charity fund, which will be donated to a charity organization's account in the customer's name.",
+    "sourceCategory": "commitment account for charity",
+    "category": "Term & committed"
+  },
+  {
+    "bank": "Woori bank",
+    "name": "Fortune Deposit Account",
+    "khr": 0.0535,
+    "usd": 0.0395,
+    "date": "28-10-2026",
+    "summary": "At the maturity date or upon account closure\r\nPartial withdrawal is not allowed",
+    "description": "Minimum initial $25, withdrawal at maturity date.Generate additional income through interest rate\r\nInterest is calculated daily and paid monthly, paid annually or on maturity date",
+    "sourceCategory": "commitment account",
+    "category": "Term & committed"
+  },
+  {
+    "bank": "Woori bank",
+    "name": "Planned Savings Account",
+    "khr": 0.0565,
+    "usd": 0.0455,
+    "date": "28-10-2026",
+    "summary": "Customer can deposit every month until reach target",
+    "description": "You can make regular deposits with a specific amount and period for competitive interest rates.Affordable monthly deposit with amount as low as KHR 40,000 or USD 10",
+    "sourceCategory": "commitment account",
+    "category": "Goal savings"
+  },
+  {
+    "bank": "Woori bank",
+    "name": "Planned Savings PLUS Account",
+    "khr": 0.051,
+    "usd": 0.038,
+    "date": "28-10-2026",
+    "summary": "Interest rate will be changed to 1% if under 12 months.",
+    "description": "Minimum initial $25, withdrawal at maturity date.Flexibility in deposit term from 3 months to 36 months.\r\nMaking additional deposit anytime.Interest is calculated daily and paid on maturity date. For pre-mature withdrawal​, receive interest rate 1%",
+    "sourceCategory": "commitment account",
+    "category": "Goal savings"
+  },
+  {
+    "bank": "Woori bank",
+    "name": "Best Child Account",
+    "khr": 0.055,
+    "usd": 0.05,
+    "date": "28-10-2026",
+    "summary": "Customer cannot withdrawal until the child reaches 18 years old.",
+    "description": "Minimum initial $25. High interest rate up to 5.50% per year.Interest is accrued daily and capitalized monthly. Withdrawal when the child reaches 18 years old.",
+    "sourceCategory": "Youth & family",
+    "category": "Youth & family"
+  },
+  {
+    "bank": "Woori bank",
+    "name": "Fortune Deposit Plus",
+    "khr": 0.056,
+    "usd": 0.042,
+    "date": "28-10-2026",
+    "summary": "The interest will be change to 1% if less then 12 months.",
+    "description": "Minimum initial $25. Less then 12 months the interest 1% (pre-maturity). Interest is calculated daily and paid at maturity",
+    "sourceCategory": "commitment account",
+    "category": "Term & committed"
+  },
+  {
+    "bank": "Phillip bank",
+    "name": "Savings Account",
+    "khr": 0.0225,
+    "usd": 0.02,
+    "date": "54",
+    "summary": "Customer can deposit & withdrawal any time",
+    "description": "Minimum initial deposit of KHR 20,000 / USD 5. Earn interest every day based on your balance.24/7 access to your money, with no annual fee.Withdraw up to USD 1,000 per day, or USD 3,000 upon request. USD 0- 500 / KHR 0- 2,000,000\t0%\t0%\r\n> USD 500 / KHR 2,000,000\t0.50%\t0.75%\r\n> USD 5,000 / KHR 20,000,000\t1.00%\t1.25%\r\n> USD 50,000 / KHR 200,000,000\t1.50%\t1.75%\r\n> USD 100,000 / KHR 400,000,000\t2.00%\t2.25%",
+    "sourceCategory": "commitment account",
+    "category": "Everyday access"
+  },
+  {
+    "bank": "Phillip bank",
+    "name": "Current Account-Auto save",
+    "khr": 0.01,
+    "usd": 0.01,
+    "date": "69",
+    "summary": "Pay suppliers, receive customer payments, and manage payroll all in one account.",
+    "description": "Current - Auto Save\r\n\r\nMinimum initial deposit of USD 3,000 or KHR 12 million\r\n\r\nMinimum monthly average balance of USD 3,000 or KHR 12 million. Pay suppliers, receive customer payments, and manage payroll all in one account. First USD 500 or KHR 2 million\t0%\t0%\r\nNext USD 2,500 or KHR 10 million\t1.00%\t1.00%\r\nRemaining balance above USD 3,000 or KHR 12 million\t2.00%\t2.00%",
+    "sourceCategory": "commitment account",
+    "category": "Everyday access"
+  },
+  {
+    "bank": "Phillip bank",
+    "name": "Current Account – Auto Plus",
+    "khr": 0.035,
+    "usd": 0.035,
+    "date": "70",
+    "summary": "It is different from Current Account -Auto save next balance up to $245,000.00",
+    "description": "Current - Auto Plus\r\n\r\nMinimum initial deposit of USD 20,000 or KHR 80 million\r\n\r\nMinimum on-going balance of USD 3,000 or KHR 12 million. First USD 5,000 or KHR 20 million\t0%\t0%\r\nNext USD 245,000 or KHR 980 million\t3.00%\t3.00%\r\nNext USD 2,750,000 or KHR 11,000 million\t3.50%\t3.50%\r\nRemaining balance above USD 3 million or KHR 12,000 million\t2.00%\t2.00%",
+    "sourceCategory": "commitment account",
+    "category": "Everyday access"
+  },
+  {
+    "bank": "Phillip bank",
+    "name": "Savings Vault",
+    "khr": 0.0275,
+    "usd": 0.025,
+    "date": "72",
+    "summary": "Customer cannot withdrawal through phone or ATM only visit branches",
+    "description": "Minimum initial deposit of USD 2,500 or KHR 10,000,000.0 Balance\tUSD\tKHR\r\n0 – USD 5,000 / KHR 20 million\t1.00%\t1.25%\r\n> USD 5,000 / KHR 20 million\t1.50%\t1.75%\r\n> USD 50,000 / KHR 200 million\t2.00%\t2.25%\r\n> USD 100,000 / KHR 400 million\t2.50%\t2.75%. To protect from Scams. You can withdrawal only come to the branches. Add funds anytime. Earn interest daily.",
+    "sourceCategory": "commitment account",
+    "category": "Notice & restricted"
+  },
+  {
+    "bank": "Phillip bank",
+    "name": "Future Account",
+    "khr": 0.03,
+    "usd": 0.03,
+    "date": "73",
+    "summary": "Customer can deposit every monthly from 6 months to 120 months up to 25 months will get interest 5%",
+    "description": "Minimum initial deposit of KHR 20,000 / USD 5. Choose your saving term (6, 12, or up to 120 months) and monthly deposit to suit your life. Interest is calculated daily and paid monthly. Completing the term maximizes returns. 3-12months\t3.00%\t3.00%\r\n13-24 months\t4.00%\t4.00%\r\n25-120 months\t5.00%\t5.00%",
+    "sourceCategory": "Add Monthly",
+    "category": "Goal savings"
+  },
+  {
+    "bank": "Phillip bank",
+    "name": "Term Deposit Account",
+    "khr": 0.0475,
+    "usd": 0.04,
+    "date": "74",
+    "summary": "Interest is only paid at maturity, so if the account is closed before that date, the interest will not be applied.",
+    "description": "Minimum initial deposit of KHR 400,000 / USD 100. Interest is only paid at maturity, so if the account is closed before that date, the interest will not be applied.",
+    "sourceCategory": "commitment account",
+    "category": "Term & committed"
+  },
+  {
+    "bank": "Phillip bank",
+    "name": "Parent Child Account",
+    "khr": 0.0625,
+    "usd": 0.0625,
+    "date": "75",
+    "summary": "Customer can choose without insurance cover or with insurance cover",
+    "description": "Minimum initial deposit of KHR 20,000 / USD 5. Without life insurance cover 6.25%. Add money anytime via fund transfer, Cash Deposit Machine (CDMs) or any branches. With Life Insurance Covered\r\nBalance\tUSD\tKHR\tSum Insured\r\n< USD 1,200 / KHR 4,800,000\t6.25%\t6.25%\t-\r\n≥ USD 1,200 / KHR 4,800,000\t3.00%\t3.00%\tUSD 5,000\r\n≥ USD 3,000 / KHR 12 million\t3.00%\t3.00%\tUSD 12,000\r\n≥ USD 5,000 / KHR 20 million\t3.00%\t3.00%\tUSD 20,000. To withdraw pre-maturity date customer needs to notice 30 days in advance and subject to charge penalty 1% on the last principal balance. If customers didn’t notice or notice less than 30 days, the penalty charge is 1.5% on the ending balance and bank internal approval is required.",
+    "sourceCategory": "commitment account",
+    "category": "Youth & family"
+  },
+  {
+    "bank": "Acleda Bank",
+    "name": "Saving account",
+    "khr": 0.01,
+    "usd": 0.01,
+    "date": "46122",
+    "summary": "Customer can deposit & withdrawal any time",
+    "description": "No initial deposit.\r\nNo minimum balance.\r\nNo service charged for account opening or closing*.\r\nFree of charge for Customer Account Information card and KHR12,000; USD3; THB120 or equivalent to other currencies for using passbook.x ≤ 20 million = 0.20%\tx ≤ 5,000 = 0.20%\r\nx ≤ 200 million = 0.30%\tx ≤ 50,000 = 0.30%\r\nx ≤ 400 million = 0.50%\tx ≤ 100,000 = 0.50%\r\nx ≤ 2000 million = 0.75%\tx ≤ 500,000 = 0.75%\r\nx > 2000 million = 1.00%\tx > 500,000 = 1.00%",
+    "sourceCategory": "In & Out account",
+    "category": "Everyday access"
+  },
+  {
+    "bank": "Acleda Bank",
+    "name": "Notice Withdrawal Account",
+    "khr": 0.025,
+    "usd": 0.02,
+    "date": "46122",
+    "summary": "For withdrawal customer need to notice 14 days",
+    "description": "Notice: 7 Days\tKHR Standard Rates + 2.3%\tStandard Rates + 1.8%\r\n           14 Days\tUSD Standard Rates + 2.5%\tStandard Rates + 2%",
+    "sourceCategory": "In & Out account",
+    "category": "Notice & restricted"
+  },
+  {
+    "bank": "Acleda Bank",
+    "name": "Demand Deposit Account",
+    "khr": 0,
+    "usd": 0,
+    "date": "46122",
+    "summary": "Our bank will provide the report of your demand deposit account every month for your reference.",
+    "description": "Initial deposit only KHR10,000; USD10; THB400; EUR10.\r\nMinimum balance only KHR10,000; USD10; THB400; EUR10.\r\nNo service charged for account opening or closing*.\r\nOur bank will provide the report of your demand deposit account every month for your reference. Free for two months requested and charge KHR8.000, USD2, THB80 or equivalent per month on the number of months requested more than two months.",
+    "sourceCategory": "In & Out account",
+    "category": "Everyday access"
+  },
+  {
+    "bank": "Acleda Bank",
+    "name": "Current Account",
+    "khr": 0,
+    "usd": 0,
+    "date": "46122",
+    "summary": "Customer can make payment by check or cash without interest rate",
+    "description": "Customer can make all your payments by check and will receive fast personal service with the security of a bank backed by international investors and employ the latest world class information technology. Deposits and withdrawals in cash or by check can be made at any time during business hours,",
+    "sourceCategory": "In & out account with cheque",
+    "category": "Everyday access"
+  },
+  {
+    "bank": "Acleda Bank",
+    "name": "Current Account Plus",
+    "khr": 0.0075,
+    "usd": 0.0075,
+    "date": "46122",
+    "summary": "Customer can make payment by check or cash with interest rate",
+    "description": "Customer can make all your payments by check and will receive fast personal service with the security of a bank backed by international investors and employ the latest world class information technology. Deposits and withdrawals in cash or by check can be made at any time during business hours.                                                                                            balance\t          Rate KHR\t        Balance\tRate USD\r\nx ≤ 20 million\t0.10%\tx ≤ 5,000\t         0.10%\r\nx ≤ 200 million\t0.20%\tx ≤ 50,000\t         0.20%\r\nx ≤ 400 million\t0.50%\tx ≤ 100,000\t0.50%\r\nx ≤ 2000 million\t0.60%\tx ≤ 500,000\t0.60%\r\nx > 2000 million\t0.75%\tx > 500,000\t0.75%",
+    "sourceCategory": "In & out account with cheque",
+    "category": "Everyday access"
+  },
+  {
+    "bank": "Acleda Bank",
+    "name": "Term Deposit",
+    "khr": 0.042,
+    "usd": 0.034,
+    "date": "46122",
+    "summary": "There are 3 types of Term Depos. Term deposit is from 1 month to 180 months",
+    "description": "There are 3 types of Term Deposit: Hi-growth (1 month -24 months, Hi-income (1 month- 24 months) and Long Term (36 months-180 months). Deposit can be at the counter, MB &IB. For deposit through MB & IB the interest is higher than counter 0.05%.",
+    "sourceCategory": "commitment account",
+    "category": "Term & committed"
+  },
+  {
+    "bank": "Acleda Bank",
+    "name": "Euro Flex Account",
+    "khr": 0,
+    "usd": 0,
+    "date": "46122",
+    "summary": "It is same as Current Account, but capital or fund in Euro currency.",
+    "description": "Euro Flex Account is a Euro currency Current Deposit with which ACLEDA Bank allows its customers to withdraw or deposit in cash or check in EUR, USD, THB or other currencies according to ACLEDA Bank's prevailing exchange rate at the processing time.",
+    "sourceCategory": "In & out account with cheque",
+    "category": "Everyday access"
+  },
+  {
+    "bank": "Acleda Bank",
+    "name": "Securities Account",
+    "khr": 0.025,
+    "usd": 0.02,
+    "date": "46122",
+    "summary": "Facilitate transactions of securities settlement in Cambodian securities market; and\r\nSafe cash management.",
+    "description": "Securities Account is a corporate deposit account of ACLEDA Bank allowing securities firms or related agents licensed from Securities and Exchange Commission of Cambodia (SECC) to settle payments for securities trade.Currency of Securities Account is Khmer Riel and US Dollar.\r\nFor account opening, you can select Current Account, Savings Account, or Demand Deposit Account;\r\nSpecially used for securities related transactions;\r\nFacilitate securities business and settlement by System of Securities Clearing and Settlement;\r\nSettlement from Securities Account will be carried out under the payment order or electronic payment order from the system of Cambodian securities market.\r\nThe interest rate of Securities Account is daily accrued and monthly capitalized.",
+    "sourceCategory": "In & out account with cheque",
+    "category": "Special purpose"
+  },
+  {
+    "bank": "Acleda Bank",
+    "name": "Monk Account and Pagoda Fund Account",
+    "khr": 0.025,
+    "usd": 0.02,
+    "date": "46122",
+    "summary": "Monk Account and Pagoda Fund Account is one of our deposit services which allowed monk, pagoda or the Buddhist association to open a deposit account for management of cash or pagoda fund etc.",
+    "description": "Keeping cash or fund of a pagoda or monk in the safe place and conveniently and it can be made withdrawal as needed at any time.\r\nManagement of cash flows with transparency and safety at ACLEDA Bank Plc. and paying in cash with other parties.\r\nReceiving funds that can be transferred into an account via ACLEDA mobile, ACLEDA Internet Banking and ACLEDA E-commerce anytime, anywhere worldwide from disciples of Buddhist and the general public.\r\nGetting high interest income.\r\nPreventing risks.\r\nBuilding the confidence and liberality from disciples of the Buddhist.Monk Account and Pagoda Fund Account is a kind of Current Account, Savings Account, Demand Deposit Accounts or Term Deposit, according to the requirement.\r\nThe initial deposit and minimum account balance are not required.\r\nCurrency is available in Khmer Riel, US Dollar or Thai Baht.",
+    "sourceCategory": "In & out account with cheque",
+    "category": "Special purpose"
+  },
+  {
+    "bank": "Acleda Bank",
+    "name": "Islamic Deposit",
+    "khr": 0.042,
+    "usd": 0.034,
+    "date": "46122",
+    "summary": "It aims to provide Cambodian Muslims with a savings account that operates on an Interest-Free (Profit Sharing instead of interest) or Interest (RIBA) Transfer.",
+    "description": "Islamic Savings Account\r\nNo initial deposit required.\r\nNo minimum balance required.\r\nIslamic Current Account Pls\r\nInitial deposit and minimum blance is KHR2,000,000 or USD500.\r\nCATA Account\r\nNo initial deposit required.\r\nNo minimum balance required.\r\nTerm Deposit\r\nInitial deposit and minimum blance follow the requirements of ACLEDA Bank's Term Deposit.\r\nAccount available in KHR & USD.",
+    "sourceCategory": "commitment account",
+    "category": "Special purpose"
+  },
+  {
+    "bank": "Acleda Bank",
+    "name": "Future Kid Account",
+    "khr": 0.01,
+    "usd": 0.01,
+    "date": "46122",
+    "summary": "Parents or guardians joint account and the child's name is defined as account name.",
+    "description": "Providing child an oppotunity to learn about the advantage of money savings and instruct them in the basic knowledge of payment through banking system.\r\nGain high interest. Khmer Riel, US Dollar, and Thai Baht currencies are available for Future Kid Account.\r\nCustomer can buy life insurance which the sum assured from US$ 5,000 (if needed).\r\nHaving parents or guardians joint account and the child's name is defined as account name.\r\nEach child can have only one account of this account type. You cannot open an account for many children.\r\nInitial deposit and minimum account balance is not required.\r\nMaximum account balance is infinite.",
+    "sourceCategory": "In & Out account",
+    "category": "Youth & family"
+  },
+  {
+    "bank": "AMK Bank",
+    "name": "Easy Account",
+    "khr": 0.03,
+    "usd": 0.03,
+    "date": null,
+    "summary": "Allowing customers to deposit and withdraw cash whenever needed.",
+    "description": "Easy deposit and withdraw anytime, anywhere. No fees with full access via AMK channels and Mobile Banking. Earn attractive interest with no minimum balance.Currency KHR/USD\r\n\r\nAnnual Interest Rate Up to 3.00%,.Initial Deposit KHR1,000/ USD1. Minimum Balance\r\nNil. Account Ownership ATM Card/Saving Paper Card",
+    "sourceCategory": "In & Out account",
+    "category": "Everyday access"
+  },
+  {
+    "bank": "AMK Bank",
+    "name": "New Gen Account",
+    "khr": 0.03,
+    "usd": 0.03,
+    "date": null,
+    "summary": "It is the same Esay Account but jont with parents.",
+    "description": "A saving account provides your child aged 12 to under 18 who does not yet possess valid identification documents with an opportunity to learn responsible money habits in a safe and supervised setting, giving parents and guardians peace of mind. Kids manage their own money with parental guidance and oversight, without transaction control.Daily Limit  withdrawal KHR 1,000,000 and USD 250, Deposit KHR 40,000,000 and USD 10,000\r\nMonthly Limit withdrawal KHR 10,000,000 and USD 2,500. Deposit Unlimited",
+    "sourceCategory": "Youth & family",
+    "category": "Youth & family"
+  },
+  {
+    "bank": "AMK Bank",
+    "name": "Lucky Account",
+    "khr": 0.0375,
+    "usd": 0.035,
+    "date": null,
+    "summary": "Similar to Easy account but outstanding balance cannot less than $5000.",
+    "description": "Currency KHR/USD, Initial Deposit KHR2,000,000/ USD500, Minimum Balance KHR2,000,000/ USD500                                  <= KHR 20,000,000/ USD 5,000 KHR 3%, USD 2.75%.  > KHR 20,000,000 to KHR 200,000,000/ > USD 5,000 to USD 50,000 KHR 3.50% USD 3.25%. > KHR 200,000,000/ USD 50,000 KHR 3.75% USD 3.50%",
+    "sourceCategory": "In & Out account",
+    "category": "Everyday access"
+  },
+  {
+    "bank": "AMK Bank",
+    "name": "Smart Kid account",
+    "khr": 0.03,
+    "usd": 0.03,
+    "date": null,
+    "summary": "Term up to 17 years, Minimum Monthly deposit $10, Insurance cover",
+    "description": "Long-term saving for children’s education or future goals. Free insurance coverage up to USD 200,000. Start with as little as KHR 40,000 / USD 10. Offer life insurance to the account holder for illness with the maximum up to USD5,000 and accident is 300% of the saving account balance in previous month end or maximum up to USD200,000.",
+    "sourceCategory": "Youth & family",
+    "category": "Youth & family"
+  },
+  {
+    "bank": "AMK Bank",
+    "name": "Future account",
+    "khr": 0.0475,
+    "usd": 0.045,
+    "date": null,
+    "summary": "Customers simply make a fixed monthly deposit based on the agreed amount set when opening the account.",
+    "description": "saving account is designed for customers with a regular income who wish to save toward specific goals such as education, healthcare, home construction or renovation, and other personal needs. Customers simply make a fixed monthly deposit based on the agreed amount set when opening the account.                                                          Term 3 to 36months, Initial Deposit KHR20,000/ USD5, Min Monthly Deposit KHR20,000/ USD5                                     Term (Months)            KHR                       USD\r\n3-5                                  3.25%                    3.25%\r\n6-8                                  3.75%                     3.75%\r\n9-11                               4.25%                     4.00%\r\n12-17                             4.75%                     4.50%\r\n18-23                             4.75%                     4.50%\r\n24-35                             5.00%                     4.75%\r\n36                                    5.50%                     5.00%",
+    "sourceCategory": "Add Monthly",
+    "category": "Goal savings"
+  },
+  {
+    "bank": "AMK Bank",
+    "name": "Happy Old Age Account",
+    "khr": 0.02,
+    "usd": 0.02,
+    "date": null,
+    "summary": "Customer can deposit montly for retirement plan receve 2% and bonus 5%",
+    "description": "Customers can make a fixed monthly deposit based on the agreed amount set at account opening. In addition to earning interest on their savings 2%, customers receive a 5% bonus on the agreed. Customer monthly deposit and receive life insurance coverage of up to 300% of their previous month-end balance, or a maximum up to USD 200,000. Annual Interest Rate 2.00%, Term 60 months, Initial Deposit KHR20,000/ USD5, Min Monthly Deposit\r\nKHR20,000/ USD5",
+    "sourceCategory": "Add Monthly",
+    "category": "Goal savings"
+  },
+  {
+    "bank": "AMK Bank",
+    "name": "Individual Term Deposit Account",
+    "khr": 0.06,
+    "usd": 0.05,
+    "date": null,
+    "summary": "Option to receive interest end of month or on maturity date. For 36 months rate KHR 6.5%, USD5.50%",
+    "description": "Choose between 1–36 months based on saving goals. Option to receive interest end of month or on maturity date.                     Term 1 to 36 months, Initial Deposit KHR100,000/ USD25, Account Ownership Certificate of Fixed Term Deposit",
+    "sourceCategory": "commitment account",
+    "category": "Term & committed"
+  },
+  {
+    "bank": "Canadian Bank",
+    "name": "Saving account",
+    "khr": 0.01,
+    "usd": 0.0075,
+    "date": null,
+    "summary": "Customer can deposit & withdrawal any time",
+    "description": "Free deposit/withdrawal via ATM/CRM\r\nNotification alert on mobile banking of account transaction\r\nEnjoy an attractive interest rate\r\nEnjoy QR payment discount with Canadia merchants\r\nAvailable currencies: KHR, USD, RMB and THB\r\nEnjoy others discount with Canadia group companies",
+    "sourceCategory": "In & Out account",
+    "category": "Everyday access"
+  },
+  {
+    "bank": "Canadian Bank",
+    "name": "Current Account",
+    "khr": 0,
+    "usd": 0,
+    "date": null,
+    "summary": "Customer can payment by cash or cheaque.",
+    "description": "Currency                                                                            USD                KHR                 RMB                       THB                                                                                                                                                                                     Minimum opening balance\tResident            USD200 or equivalent\tRMB1,000\tTHB40,000\r\n                                                                Non-Resident  USD1,000 or equivalent\r\nMinimum on-going balance\t\t              USD200 or equivalent\t                                 THB 8,000\r\nVisa/UnionPay debit card\t\t              USD 0.50 or equivalent per month\t    No\r\nDebit card replacement fee                                       USD5 or equivalent\t                                    No",
+    "sourceCategory": "In & out account with cheque",
+    "category": "Everyday access"
+  },
+  {
+    "bank": "Canadian Bank",
+    "name": "Digital account",
+    "khr": 0,
+    "usd": 0,
+    "date": null,
+    "summary": "Savings Account with just a smartphone and your national ID.",
+    "description": "Check balance easily via Canadia Bank App\r\nReceive local transfers to your digital account from Canadia Bank Accounts and other bank accounts\r\nEnjoy cashless experience of QR scan for payment\r\nEnjoy bill payment via Canadia Bank App\r\nEnjoy phone top up via Canadia Bank App\r\nCheck the daily Exchange Rate with ease",
+    "sourceCategory": "In & Out account",
+    "category": "Everyday access"
+  },
+  {
+    "bank": "Canadian Bank",
+    "name": "Teen Account",
+    "khr": 0,
+    "usd": 0,
+    "date": null,
+    "summary": "Customer can deposit & withdrawal any time. The kids 13 years old and under 18 years old can help personal accout or join account with parents.",
+    "description": "Eligible Age (Year-Old)\t13 ≥ Age < 15\t15 ≥ Age < 18\r\nCurrency\tUSD\tKHR\tUSD\r\nAvailable to open\tCanadia Bank Counter and COE (Center of Excellence) Portal\r\nMinimum Opening Balance\tUSD 1 or equivalent\tNot required\tUSD 1 or equivalent\r\nMinimum On-Going Balance (Freeze Amount)\tUSD 1 or equivalent\r\nNon-Residence (Foreigner)\tA passport is available and required to open a joint account with parent(s) or guardian(s).\r\nMobile Banking\tAvailable\r\nDaily Transaction on Mobile App\tUSD 100 or equivalent\tUSD 10,000 or equivalent\r\nDaily Transaction via Over-the-Counter\tNot Allowed\tUSD 10,000. Deposit Amount\tUnlimited",
+    "sourceCategory": "In & Out account",
+    "category": "Youth & family"
+  },
+  {
+    "bank": "Canadian Bank",
+    "name": "Junior Account",
+    "khr": 0.049,
+    "usd": 0.042,
+    "date": null,
+    "summary": "Minimum opening balance\tUSD50\tKHR200,000\r\nMinimum on-going balance\tUSD2,000\tKHR8,000,000",
+    "description": "Start saving early for your child’s future with Canadia Bank Junior Account. Enjoy competitive interest rates while teaching financial literacy. Funds are securely held until your child turns 18.                                                                             ≤ USD 2,000 = 3.80%\r\n> USD 2,000 ≤ USD 10,000 = 4.20%\r\n> USD 10,000 ≤ USD 100,000 = 4.60%\r\n> USD 100,000 = 5.00%\t≤ KHR 20,000,000 = 4.20%\r\n> KHR 20,000,000 ≤ KHR 40,000,000 = 4.55%\r\n> KHR 40,000,000 ≤ KHR 400,000,000 = 4.90%                                                                                                                                            Minimum opening balance\tUSD50\tKHR200,000\r\nMinimum on-going balance\tUSD2,000\tKHR8,000,000",
+    "sourceCategory": "In & Out account",
+    "category": "Youth & family"
+  },
+  {
+    "bank": "Canadian Bank",
+    "name": "Fix deposit Account",
+    "khr": 0.0385,
+    "usd": 0.0345,
+    "date": null,
+    "summary": "Withdrawals are Not allowed for partial withdrawal",
+    "description": "Minimum opening balance\tUSD500\tKHR 2,000,000\tRMB10,000\tTHB40,000\r\nFlexible interest payment\tMonthly or at maturity date\tAt maturity date\r\nMaturity options\t• Auto-rollover principle only\r\n• Auto-rollover principle and Interest\r\n• Close at maturity\r\nCertificate\tAvailable upon customer request, USD 10 for renewal\r\nE-Certificate\tFree via Canadia Bank App\r\nEarly closure\t• USD 10 or equivalent charge applies if the account is closed before 7 days (for Fixed Deposit accounts with 7-day maturity) or before 14 days (for regular Fixed Deposit accounts)\r\n• If the account is closed before the maturity date, the normal Savings Account interest rate will apply.\r\nWithdrawals\tNot allowed for partial withdrawal",
+    "sourceCategory": "commitment account",
+    "category": "Term & committed"
+  },
+  {
+    "bank": "Canadian Bank",
+    "name": "Elite Account",
+    "khr": 0.0225,
+    "usd": 0.025,
+    "date": null,
+    "summary": "Interest payment\tEvery month\r\nMinimum opening balance\tUSD20,000\tKHR80,000,000\r\nMonthly average balance\tUSD20,000\tKHR80,000,000\r\nMinimum on-going balance\tUSD2,000\tKHR8,000,000",
+    "description": "Exclusive deposit Account specially designed for High-Net-Worth individuals. As our Elite customer, you will enjoy our private banking services with dedicated Relationship Manager managing your financial transactions at an attractive interest rate.                                                                                                                                                                                     0.50% if daily balance ≤ USD20,000\r\n• 1.50% if daily balance ≤ USD200,000\r\n• 1.75% if daily balance ≤ USD500,000\r\n• 2.00% if daily balance ≤ USD1,000,000\r\n• 2.25% if daily balance > USD1,000,000\t• 0.75% if daily balance < KHR80,000,000\r\n• 1.75% if daily balance ≤ KHR800,000,000\r\n• 2.00% if daily balance ≤ KHR2,000,000,000\r\n• 2.25% if daily balance ≤ KHR4,000,000,000\r\n• 2.50% if daily balance > KHR4,000,000,000",
+    "sourceCategory": "In & Out account",
+    "category": "Special purpose"
+  },
+  {
+    "bank": "Canadian Bank",
+    "name": "Smart Business Account",
+    "khr": 0.0175,
+    "usd": 0.015,
+    "date": null,
+    "summary": "Individuals or legal entities who are merchants for the purpose of payment for goods via electronic system POS / QR / E-Commerce / Biller.",
+    "description": "Smart Business Account is a high interest rate current account opened for customers, individuals or legal entities who are merchants for the purpose of payment for goods via electronic system POS / QR / E-Commerce / Biller.            ≤ USD500 = 0.50%\r\n≤ USD20K = 0.75%\r\n≤ USD500K = 1.25%\r\n> USD500K = 1.50%\t> KHR2M = 0.75%\r\n≤ KHR80M= 1.00%\r\n≤ KHR2,000M = 1.50%\r\n> KHR2,000M = 1.75%                                                                                                                                                                                  Minimum opening balance\tUSD 5 or KHR 20,000\r\nMinimum On-Going Balance\tUSD 1 or KHR 4,000\r\nMonthly average balance\tNot Require",
+    "sourceCategory": "In & out account with cheque",
+    "category": "Special purpose"
+  },
+  {
+    "bank": "Canadian Bank",
+    "name": "NSSF Member Account",
+    "khr": 0.02,
+    "usd": 0.01,
+    "date": null,
+    "summary": "For daily transection and NSSF member receive all NSSF benefit disbursements directly into their account with Canadian Bank",
+    "description": "The NSSF Member Account is a savings account designed in cooperation with the National Social Security Fund to provide fast and easy banking services for all the daily transactions and paying bills via Canadia Bank App. This account also allows all Canadia NSSF Member Account users to receive all NSSF benefit disbursements directly into their Canadia Bank accounts conveniently.",
+    "sourceCategory": "In & Out account",
+    "category": "Special purpose"
+  },
+  {
+    "bank": "KB Prasac Bank",
+    "name": "Current Account",
+    "khr": 0,
+    "usd": 0,
+    "date": null,
+    "summary": "The Current Account is a convenient method for transactions and payments by using checks for business dealings with partners.",
+    "description": "Currency KHR and USD\r\nInitial Deposit Balance\tUSD 100 / KHR 400,000\r\nMinimum Balance\r\nInterest Rate per Annum\t0%\r\nHolding Period\tUnlimited\r\nDormancy Fee\tFrom KHR 8,000 / USD 2 to KHR 40,000 / USD 10\r\nAccount Information Card\t\r\nProvided when opening an account or when requesting in case of loss or damage\r\nCan be requested at branches\r\nFree for request\r\nCheck Book Request\tUSD 5 / KHR 20,000",
+    "sourceCategory": "In & out account with cheque",
+    "category": "Everyday access"
+  },
+  {
+    "bank": "KB Prasac Bank",
+    "name": "Premium Current Account",
+    "khr": 0.04,
+    "usd": 0.035,
+    "date": null,
+    "summary": "Customer can earning high interest up to 4% p.a. with other benefits.",
+    "description": "Currency\t\r\nKHR and USD\r\nInitial Deposit Balance\tUSD 100 / KHR 400,000\r\nMinimum Balance\tUSD 500 / KHR 2,000,000\r\nInterest Rate per Annum\t\r\n≤ USD 10,000 / KHR 40,000,000 = 2.00%\r\n> USD 10,000 = 3.50%\r\n> KHR 40,000,000 = 4.00%\r\nInterest Payment\tInterest is accrued daily and credited to your account automatically at the beginning of each month or at the time of closing the account.\r\nWithholding Tax\t\r\nResident: 4%\r\nNon-resident: 14%\r\nHolding Period\tUnlimited\r\nDormancy Fee\tFrom KHR 8,000 / USD 2 to KHR 40,000 / USD 10\r\nAccount Information Card\t\r\nProvided when opening an account or when requesting in case of loss or damage\r\nCan be requested at branches\r\nFree for request\r\nCheck Book Request\tUSD 5 / KHR 20,000",
+    "sourceCategory": "In & out account with cheque",
+    "category": "Everyday access"
+  },
+  {
+    "bank": "KB Prasac Bank",
+    "name": "Digital Account",
+    "khr": 0.04,
+    "usd": 0.035,
+    "date": null,
+    "summary": "Open KB PRASAC account via KB PRASAC Mobile app by just having a phone number and national ID card, without having to visit a physical branch.",
+    "description": "Number of Account and Currency\tGet 2 accounts automatically: KHR Account and USD Account\r\nInitial & Minimum balance\tNot required\r\nWithholding Tax\t4% (Resident)\r\nInterest Payment\tInterest is accrued daily and credited to your account automatically at the beginning of each month or at the time of closing the account.\r\nMaximum balance in account\t\r\nUSD 10,000 or equivalent to KHR (for partial KYC client)\r\nMaximum amount per transaction or per day\t\r\nKHR Account: KHR 12,000,000 or\r\nUSD Account: USD 3,000\r\nDeposit\t\r\nAt any KB PRASC branch, counter or via KB PRASAC Mobile app or POS or CDM\r\nReceive funds transferred from other banks\r\nCash withdrawal or Transfer\t\r\nCan perform all transactions allowed in KB PRASAC Mobile appMaximum balance in account\tInterest Rate\tMaximum balance in account\tInterest Rate\r\n≤2,000,000\t1.50%\t≤ 500\t1.50%\r\n> 2,000,000 – ≤4,000,000\t2.50%\t> 500 – ≤ 1,000\t2.50%\r\n> 4,000,000 – ≤12,000,000\t3.00%\t> 1,000 – ≤ 3,000​\t3.00%\r\n> 12,000,000 – ≤40,000,000\t3.50%\t> 3,000 – ≤ 10,000\t3.50%\r\n> 40,000,000\t4.00%\t> 10,000\t3.50%",
+    "sourceCategory": "In & Out account",
+    "category": "Everyday access"
+  },
+  {
+    "bank": "KB Prasac Bank",
+    "name": "Savings Account",
+    "khr": 0.015,
+    "usd": 0.015,
+    "date": null,
+    "summary": "Customer can deposit & withdrawal any time",
+    "description": "nitial Deposit or Minimum Balance\tNot required\r\nInterest Payment\tInterest is accrued daily and paid at the end of each month automatically into your account or when closing the account\r\nAccount Opening\t\r\nAll KB PRASAC Bank branch offices\r\nIndividual Account: Single Account or Joint Account\r\nCorporate Account: Requires the formal decision from company’s board of directors base on its by-law.\r\nDeposit\t\r\nVia KB PRASAC Cash Deposit Machines 24/7\r\nAt any KB PRASAC office during business hours\r\nKB P​R​A​SAC​ ​Mobile​​​ app\r\nWithdrawal\t\r\nVia KB PRASAC ATM 24/7\r\nAt any KB PRASAC office during business hours\r\nKB P​R​A​SAC​ ​Mobile​​​ app",
+    "sourceCategory": "In & Out account",
+    "category": "Everyday access"
+  },
+  {
+    "bank": "KB Prasac Bank",
+    "name": "Unfixed Deposit Account",
+    "khr": 0.025,
+    "usd": 0.025,
+    "date": null,
+    "summary": "Initial Deposit not require, however minimum balance KHR 400,000 or USD 100",
+    "description": "Innitial Deposit\tNot required\r\nMinimum Balance\tKHR 400,000 or USD 100\r\nInterest Payment\tInterest is accrued daily and paid at the end of each month automatically into your account or when closing the account\r\nAccount Opening\t\r\nKB P​R​A​SAC​ ​Mobile​​​\r\nAll KB PRASAC branch offices\r\nIndividual Account: Single Account or Joint Account\r\nCorporate Account: Requires the formal decision from company’s board of directors base on its by-law.\r\nDeposit\t\r\nVia KB PRASAC Cash Deposit Machines 24/7\r\nAt any KB PRASAC office during business hours\r\nKB P​R​A​SAC​ ​Mobile​​​\r\nWithdrawal\t\r\nVia KB PRASAC ATM 24/7\r\nAt any KB PRASAC office during business hours\r\nKB P​R​A​SAC​ ​Mobile​​​\r\nFund Transfer\t\r\nSelf transfer via KB PRASAC Mobile or ATM anytime and anywhere\r\nFund transfer to non-account\r\nAt any KB PRASAC office during business hours\r\nFund transfer within KB PRASAC branches and across some banks and MFIs in Cambodia",
+    "sourceCategory": "In & Out account",
+    "category": "Everyday access"
+  },
+  {
+    "bank": "KB Prasac Bank",
+    "name": "Flexi Growth Savings Account",
+    "khr": 0.03,
+    "usd": 0.03,
+    "date": null,
+    "summary": "Initial Deposit not require, however minimum balance KHR 1,000,000 or USD 250. Fund transfer to business partner up to $100,000 per day.",
+    "description": "Currency\tKHR\t                                    USD\r\nAmount\tInterest Rate\tAmount\tInterest Rate\r\nIndividual Account\t≤200,000,000\t2.75%\t≤50,000\t2.75%\r\n> 200,000,000\t3.00%\t> 50,000\t3.00%\r\nCorporate Account\t≤400,000,000\t2.75%\t≤100,000\t2.75%\r\n> 400,000,000\t3.00%\t> 100,000\t3.00%",
+    "sourceCategory": "In & out account with cheque",
+    "category": "Everyday access"
+  },
+  {
+    "bank": "KB Prasac Bank",
+    "name": "Savings Plan Account",
+    "khr": 0.06,
+    "usd": 0.06,
+    "date": null,
+    "summary": "a fixed amount every month until you reach a desired amount for your goal. Term 2 months to 120 months",
+    "description": "Currency\tKHR or USD\r\nTerm\tStandard Rate\tBonus Rate\tTotal Rate\r\n2 months\t2.00%\t0.75%\t2.75%\r\n3 months\t2.00%\t2.00%\t4.00%\r\n4 months\t2.00%\t2.25%\t4.25%\r\n5 months\t2.00%\t2.50%\t4.50%\r\n6 months\t2.00%\t2.75%\t4.75%\r\n7 months\t2.00%\t2.80%\t4.80%\r\n8 months\t2.00%\t2.90%\t4.90%\r\n9 months\t2.00%\t3.00%\t5.00%\r\n10 months\t2.00%\t3.10%\t5.10%\r\n11 months\t2.00%\t3.20%\t5.20%\r\n12 months\t2.00%\t4.00%\t6.00%\r\n18 months\t2.00%\t4.50%\t6.50%",
+    "sourceCategory": "commitment account",
+    "category": "Term & committed"
+  },
+  {
+    "bank": "KB Prasac Bank",
+    "name": "Kid Growth Savings Account",
+    "khr": 0.055,
+    "usd": 0.055,
+    "date": null,
+    "summary": "It is a Joint Account between kid and parents or guardian",
+    "description": "Eligible Customer\tKid is less than 16 years old; parents and guardian deposit for their kids for the future usage\r\nInitial Deposit\tNot required\r\nMinimum Balance\tKHR 400,000 or USD 100\r\nTenor\tFrom 2 years to 18 years                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 KHR\t                                  USD\r\nAmount\tInterest Rate\tAmount\tInterest Rate\r\n≤ 4 Million\t4.50%\t≤ 1,000\t4.50%\r\n> 4 Million – 20 Million\t5.00%\t> 1,000 – 5,000\t5.00%\r\n> 20 Million\t5.50%\t> 5,000\t5.50%                                                                                                                                                    Withdrawal\t\r\nAt any KB PRASAC office during business hours\r\nUnless the account tenor is one year or above\r\nClosing Account\t\r\nAt any KB PRASAC office during business hours\r\nClose account before one year: Offer interest rate of Savings Account\r\nClose account after one year: Offer interest rate of Savings Account for the latest year with the tenor is less than one year",
+    "sourceCategory": "Youth & family",
+    "category": "Youth & family"
+  },
+  {
+    "bank": "KB Prasac Bank",
+    "name": "Term Deposit Account",
+    "khr": 0.06,
+    "usd": 0.05,
+    "date": null,
+    "summary": "Term deposit from 1 month to 60 months",
+    "description": "Maturity Growth\r\nTerms           \tKHR\t                                                                              USD\r\nStandard Rate\tBonus Rate\tTotal Rate\tStandard Rate\tBonus Rate\tTotal Rate\r\n1 month\t1.75%\t0.25%\t2.00%\t1.50%\t–\t1.50%\r\n2 months\t2.00%\t0.25%\t2.25%\t1.75%\t–\t1.75%\r\n3/4/5 months\t3.00%\t0.25%\t3.25%\t2.75%\t–\t2.75%\r\n6/7/8 months\t4.00%\t0.50%\t4.50%\t3.25%\t0.50%\t3.75%\r\n9/10/11 months\t4.25%\t0.50%\t4.75%\t3.50%\t0.50%\t4.00%\r\n12/18/24/36/48/60 months\t5.50%\t0.50%\t6.00%\t4.50%\t0.50%\t5.00%",
+    "sourceCategory": "commitment account",
+    "category": "Term & committed"
+  },
+  {
+    "bank": "KB Prasac Bank",
+    "name": "Merchant Savings Account",
+    "khr": 0.04,
+    "usd": 0.035,
+    "date": null,
+    "summary": "offers all merchants (business owners) with a high interest rate of up to 4.00% per annum for Merchant Savings Account.",
+    "description": "Initial Balance\tNot required\r\nMinimum Balance\tNot required\r\nInterest Payment\tInterest is accrued daily and deposited to your account at the beginning of every month automatically or when closing the account\r\nAccount Opening\t\r\nAll KB PRASAC branch offices or\r\nThrough bank staff\r\nDeposit/Withdrawal/Transfer\t\r\nAll KB PRASAC branch offices during working hours\r\nVia KB PRASAC Cash Deposit Machines or ATM\r\nTransfer to account via KB PRASAC Mobile\r\nTransfer from other banks\r\nInward transfer from overseas",
+    "sourceCategory": "In & Out account",
+    "category": "Everyday access"
+  },
+  {
+    "bank": "KB Prasac Bank",
+    "name": "Employee Savings Account",
+    "khr": 0.065,
+    "usd": 0.065,
+    "date": null,
+    "summary": "A type of savings account that facilitates corporate customers to save various benefits to provide to their employees",
+    "description": "Currency\tKHR and USD\r\nAnnual Interest\t 6.50% (applicable for all currencies)\r\nInterest Payment\tInterest is accrued daily and pay annually\r\nWithholding Tax\t\r\nResident 6%\r\nNon-resident 14%\r\nInitial Balance\tNot require\t\r\nMinimum Balance\tUSD 100 or KHR 400,000  \t\r\nWithdraw money at all branches and must have a permit from the company\r\nWithdraw money only at KB PRASAC counters\r\nRequire beneficiary employees to withdraw money directly at KB PRASAC\r\nCross-branch withdrawal charges based on interbranch money transfer fee\r\nFee charge 0.25% of the amount requested for withdrawal (minimum KHR 40,000or USD 10) in case of request for withdrawal other than the above conditions for free withdrawal.",
+    "sourceCategory": "In & out account with protection",
+    "category": "Special purpose"
+  },
+  {
+    "bank": "KB Prasac Bank",
+    "name": "Group Account",
+    "khr": 0.035,
+    "usd": 0.035,
+    "date": null,
+    "summary": "Customer who is the primary account holder can create and invite members to join a Group Account via KB PRASAC Mobile app, anytime, anywhere, without having to visit any bank branch,",
+    "description": "US Dollar\tKhmer Riel\r\nAmount in Account\tInterest rate\tAmount in Account\tInterest rate\r\n<= 5,000\t2.50%\t<= 20,000,000\t2.50%\r\n<= 10,000\t3.00%\t<= 40,000,000\t3.00%\r\n> 10,000\t3.50%\t> 40,000,000\t3.50%        Currency\t\r\nKHR or USD\r\nNumber of group accounts\t\r\nPrimary Account Holder: A customer can open a group account and be the primary account holder of up to 20 group accounts.\r\nMember: A customer can be a member in unlimited group accounts.\r\nWays to create Group Account\t\r\nVia KB PRASAC Mobile app\r\nWays to perform transactions Group Account\t\r\nVia KB PRASAC Mobile app only\r\nMinimum initial deposit balance\t\r\nNot required\r\nMinimum Account Balance\t\r\nNot required\r\nInterest Payment\t\r\nInterest is accrued daily and paid at the end of each month automatically into the group account or when closing the account",
+    "sourceCategory": "In & Out account",
+    "category": "Everyday access"
+  },
+  {
+    "bank": "KB Prasac Bank",
+    "name": "Junior Account",
+    "khr": 0.04,
+    "usd": 0.035,
+    "date": null,
+    "summary": "Monitor and review children’s account transactions and spending at any time.",
+    "description": "USD\t                                                                                      KHR\r\nBalance\tInterest Rate\tBalance\tInterest Rate\r\n≤ USD 500\t1.50%\t≤ KHR 2,000,000\t1.50%\r\n> USD 500 – ≤ USD 1,000\t2.50%\t> KHR 2,000,000 – ≤ KHR 4,000,000\t2.50%\r\n> USD 1,000 – ≤ USD 3,000\t3.00%\t> KHR 4,000,000 – ≤ KHR 12,000,000\t3.00%\r\n> USD 3,000 – ≤ USD 10,000\t3.50%\t> KHR 12,000,000 – ≤ KHR 40,000,000\t3.50%\r\n> USD 10,000\t3.50%\t> KHR 40,000,000\t4.00%",
+    "sourceCategory": "Youth & family",
+    "category": "Youth & family"
+  },
+  {
+    "bank": "RHB Bank",
+    "name": "Saving Account",
+    "khr": 0.01,
+    "usd": 0.005,
+    "date": null,
+    "summary": "Customer can deposit & withdrawal any time",
+    "description": "Resident (individual):\tUSD10.00\tKHR 20,000.00\r\nNon-Resident (Individual):\tUSD50.00\tKHR 100,000.00\r\nNon-Individual Resident:\tUSD500.00\tKHR 2,000,000.00\r\nNon-Individual Non-Resident: \tUSD1,000.00\tKHR 3,000,000.00\r\nService Charges\r\nLost Passbook Replacement:\tUSD5.00\tKHR 20,000.00\r\nReplacement Due To Damage Passbook:\tUSD5.00\tKHR 20,000.00\r\nStanding Instructions (SI): \tUSD2.00\tKHR 5,000.00\r\nInterest Rate:\t\r\n• 0.50% per year for USD currency\r\n\r\n• 1.00% per year for KHR currency",
+    "sourceCategory": "In & Out account",
+    "category": "Everyday access"
+  },
+  {
+    "bank": "RHB Bank",
+    "name": "Current account",
+    "khr": 0,
+    "usd": 0,
+    "date": null,
+    "summary": "Customer can payment by cash or cheaque.",
+    "description": "Individual (Resident)\t\r\n- Individuals aged 18 years and above.\r\n\r\n- Resident, non-residents and staff\r\n\r\nNon-individual (Non-Resident)\t-Sole-proprietor, Partnership, Corporate, Limited Company, Association/Society/Club, Solicitors’ Client Account\r\nInitial Deposit\r\nIndividual (Resident)\r\n\r\nUSD100 (KHR500,000)\r\nIndividual (Non-Resident)\tUSD200 (KHR1,000,000)\r\nNon-Individual (Resident)\tUSD500 (KHR2,000,000)\r\nNon-Individual (Non-Resident)\tUSD1,000 (KHR3,000,000)\r\nCheque Book\r\nIndividual & Non-Individual (50 Leaves)\tUSD 10 (KHR40,000)\r\nService Charges (Half Yearly)\r\nIndividual\tUSD3 (KHR15,000)\r\nNon-Individual\tUSD5 (KHR20,000)\r\nAccount Closure\r\n\r\nAccount close within 6 months\tUSD10 or KHR 40,000\r\nAccount Dormant\tUSD10 or KHR $40,000",
+    "sourceCategory": "In & out account with cheque",
+    "category": "Everyday access"
+  },
+  {
+    "bank": "RHB Bank",
+    "name": "Current account Advantage",
+    "khr": 0.0325,
+    "usd": 0.03,
+    "date": null,
+    "summary": "Customer can payment by cash or cheaque.",
+    "description": "Amount in KHR\r\nInterest Rate (KHR)\r\nAmount in USD\r\nInterest Rate (USD)\r\nKHR 400 million above 3.25%\r\nUSD 100,000 above 3.00%\r\n >KHR 200 million - 400 million\t 3.00%\t>USD 50,000 - USD 100,000 \t 2.75%\r\n>KHR 40 million - 200 million 2.75%\r\n>USD 10,000 - USD 50,000 2.50%\r\n>KHR 12 million - 40 million 1.50%\r\n>USD 3,000 - USD 10,000 0.80%\r\n<=KHR 12 million 0.00%\r\n<=USD 3,000 0.00%",
+    "sourceCategory": "In & out account with cheque",
+    "category": "Everyday access"
+  },
+  {
+    "bank": "RHB Bank",
+    "name": "Premier Current account",
+    "khr": 0.0375,
+    "usd": 0.0325,
+    "date": null,
+    "summary": "Customer can payment by cash or cheaque.",
+    "description": "Amount in KHR\r\nInterest Rate (KHR)\r\nAmount in USD\r\nInterest Rate (USD)\r\nKHR 800 million above 3.75%, USD 200,000 above 3.25%\r\n >KHR 400 million - 800 million\t 3.25%\t>USD 100,000 - USD 200,000 \t 3.00%\r\n>KHR 200 million - 400 million 3.25%\r\n>USD 50,000 - USD 100,000 3.00%\r\n>KHR 100 million - 200 million  2.75%\r\n>USD 25,000 - USD 50,000  2.50%\r\n<=KHR 100 million  2.75%\r\n<=USD 25,000  2.50%",
+    "sourceCategory": "In & out account with cheque",
+    "category": "Everyday access"
+  },
+  {
+    "bank": "RHB Bank",
+    "name": "Fix deposit Account",
+    "khr": 0.05,
+    "usd": 0.0325,
+    "date": null,
+    "summary": "Withdrawal at maturity date",
+    "description": "Currency/Tenure\tKHR\tUSD\r\n1 month\t3.00% p.a\t1.50% p.a\r\n2 months\t3.20% p.a\t1.75% p.a\r\n3 months\t3.50% p.a\t2.25% p.a\r\n6 months\t4.25% p.a\t3.00% p.a\r\n9 months\t4.75% p.a\t3.25% p.a\r\n12 months\t5.00% p.a\t3.25% p.a\r\nAbove 18 months\tNegotiable\tNegotiable                                                                                                                                                                                         Deposit Your Savings (Minimum Deposit)\r\nIndividual:     USD500.00\tKHR 2,000,000.00\r\nNon-Individual:\tUSD1,000.00\tKHR 3,000,000.00",
+    "sourceCategory": "commitment account",
+    "category": "Term & committed"
+  },
+  {
+    "bank": "RHB Bank",
+    "name": "Smart Saving Account",
+    "khr": 0.0275,
+    "usd": 0.025,
+    "date": null,
+    "summary": "Customer can deposit & withdrawal any time",
+    "description": "Initial Deposit\r\nResident (individual):\tUSD 2.00 \tKHR 8,000\r\nService Charges \r\nLost Passbook Replacement: \tUSD 5.00\tKHR 20,000 \r\nReplacement Due To Damage Passbook: \tUSD 5.00\tKHR 20,000 \r\nInterest Rate:\t• 2.50% per year for USD currency \r\n• 2.75% per year for KHR currency \r\nInterest Rate Computation/Payment:\tInterest is calculated daily and paid monthly",
+    "sourceCategory": "In & Out account",
+    "category": "Everyday access"
+  },
+  {
+    "bank": "Wing Bank",
+    "name": "Savings Account",
+    "khr": 0.03,
+    "usd": 0.03,
+    "date": null,
+    "summary": "Customer can deposit & withdrawal any time",
+    "description": "Daily Balance\r\nInterest Rate Per Annum\r\nBalance < USD 5,000 or < KHR 20,000,000\t0.10%\r\nBalance ≥ USD 5,000 or ≥ KHR 20,000,000\t3%                                                                                                                                                                                                    Balance requirement to open a new account\tN/A\r\nMinimum ongoing balance\tN/A\r\nInterest Payment\tMonthly\r\nDaily Maximum Transfer Limit\tUSD 100,000\r\nMaximum Transfer Limit per Transaction\tUSD 50,000\r\nMonthly Fee\t​Free",
+    "sourceCategory": "In & Out account",
+    "category": "Everyday access"
+  },
+  {
+    "bank": "Wing Bank",
+    "name": "Current Account",
+    "khr": 0,
+    "usd": 0,
+    "date": null,
+    "summary": "Customer can payment by cash or cheaque.",
+    "description": "Eligibility \tBe at least 18-year-old. \r\nResident or Non-resident. \r\nHave a valid National ID card or Passport. \r\nOther supporting documents including, Family book, resident letter from the authority. \r\nAccount conditions \tNo minimum deposit. \r\nNo minimum ongoing balance. \r\nCash Deposit / Withdrawal amount \tUnlimited \r\nMonthly Fee\t​Free\r\nDigital Account Statements (Via Wing Bank App)\tFree\r\nDaily transfer   \tUSD150,000 \r\nCheque book \tUSD 5 / Book",
+    "sourceCategory": "In & out account with cheque",
+    "category": "Everyday access"
+  },
+  {
+    "bank": "Wing Bank",
+    "name": "International Account",
+    "khr": 0.03,
+    "usd": 0.03,
+    "date": null,
+    "summary": "Open an International Account made for Cambodians living overseas. Saving and Current account",
+    "description": "Open from Anywhere\r\nRegister directly through the Wing Bank App using your international phone number — no branch visit required.\r\nReal-Time Money Transfers\r\nReceive funds in your account instantly, making it easier than ever to support your family, manage local expenses, or save for your future in Cambodia.\r\nFee-Free Key Services\r\nEnjoy zero fees on selected transactions within the Wing ecosystem.\r\nAll-in-One Financial Access\r\nOne account gives you total control over:\r\nKHQR payments\r\nLocal & international transfers\r\nBill payments\r\nDigital loans\r\nWingpoints rewards\r\n \r\nAdvanced Security\r\nYour accounts are protected with:\r\nOCR document verification\r\nLiveliness detection\r\nSecure OTP authentication",
+    "sourceCategory": "In & Out account",
+    "category": "Everyday access"
+  },
+  {
+    "bank": "Wing Bank",
+    "name": "Foreign Currency Account",
+    "khr": 0,
+    "usd": 0,
+    "date": null,
+    "summary": "Start managing multiple foreign currencies directly with your Wing Bank Foreign Currency Account.",
+    "description": "To open a Foreign Currency Account, customers need to maintain an active Wing Bank savings or current account in USD or KHR as the source account.\r\n\r\nEach foreign currency requires a separate account, giving customers clearer control and transparency when managing different currencies. \r\n\r\nThe Foreign Currency Account is available for non-cash transactions only. Foreign exchange conversions are made based on Wing Bank’s prevailing exchange rate at the time of transaction.\r\n\r\nFor international inward and outward remittances, correspondent bank charges may apply where applicable. Account opening must be completed at a Wing Bank branch with valid identification documents.\r\n\r\nAll Foreign Currency Account services are subject to applicable regulatory requirements, including KYC/AML, NBC reporting, and FATCA/CRS where applicable.",
+    "sourceCategory": "In & Out account",
+    "category": "Everyday access"
+  },
+  {
+    "bank": "Wing Bank",
+    "name": "Save for a Goal",
+    "khr": 0.0425,
+    "usd": 0.04,
+    "date": null,
+    "summary": "Customer can deposit daily, weekly & Monthly",
+    "description": "Interest Payment \tAt maturity \r\nTop-Up \tFully flexible (anytime) \r\nBonus Rate \tUp to 0.25% p.a. (Goal Re-Purpose) \r\nGroup Saving \tUp to 10 members \r\nAccount Management \t100% via Wing Bank App Interest Rates (p.a.)\r\nTerm (Months) \r\nSave for a Goal   Goal Re-Purpose \r\n1 \t1.50% \t1.75% \r\n2 \t1.60% \t1.85% \r\n3 \t2.00% \t2.25% \r\n4 \t2.10% \t2.35% \r\n5 \t2.20% \t2.45% \r\n6 \t3.00% \t3.25% \r\n7 \t3.10% \t3.35% \r\n8 \t3.20% \t3.45% \r\n9 \t3.50% \t3.75% \r\n10 \t3.60% \t3.85% \r\n11 \t3.70% \t3.95% \r\n12–17 \t4.00% \t4.25% \r\n18–23 \t4.00% \t4.25% \r\n24–35 \t4.00% \t4.25% \r\n36–47 \t5.00% \t5.25% \r\n48–59 \t5.00% \t5.25% \r\nFrom 60 \t5.00% \t5.25%",
+    "sourceCategory": "commitment account",
+    "category": "Goal savings"
+  },
+  {
+    "bank": "Wing Bank",
+    "name": "Term Deposit Account",
+    "khr": 0.045,
+    "usd": 0.04,
+    "date": null,
+    "summary": "Withdrawal at maturity date",
+    "description": "Term  USD (Maturity) KHR (Maturity) USD (Monthly) KHR (Monthly) \r\n1 Month \t3.10%\t3.10%\tN/A \tN/A \r\n2 Months \t3.20%\t3.20%\t2.95% \t2.95% \r\n3 Months \t3.30%\t3.30%\t3.05%\t3.05%\r\n4 Months \t3.40%\t3.40%\t3.15%\t3.15%\r\n5 Months \t3.40%\t3.40%\t3.15%\t3.15%\r\n6 Months \t3.50% \t3.50% \t3.25% \t3.25% \r\n7 Months \t3.60% \t3.60% \t3.35% \t3.35% \r\n8 Months \t3.70% \t3.70% \t3.45% \t3.45% \r\n9 Months \t4.00% \t4.00% \t3.50% \t3.50% \r\n10 Months \t4.10% \t4.10% \t3.60% \t3.60% \r\n11 Months \t4.20% \t4.20% \t3.70% \t3.70% \r\n12 Months \t4.50% \t4.50% \t4.00% \t4.00% \r\n18 Months \t4.50% \t4.50% \t4.00% \t4.00% \r\n24 Months \t4.50% \t4.50% \t4.00% \t4.00% \r\n36 Months \t5.50% \t5.50% \t4.00% \t4.00% \r\n48 Months \t5.50% \t5.50% \t4.00% \t4.00% \r\n60 Months \t5.50% \t5.50% \t4.00% \t4.00%",
+    "sourceCategory": "commitment account",
+    "category": "Term & committed"
+  },
+  {
+    "bank": "Wing Bank",
+    "name": "WingGen Account",
+    "khr": 0.03,
+    "usd": 0.03,
+    "date": null,
+    "summary": "Parents joint account with kid",
+    "description": "Wing Gen account balance\r\nInterest rate\r\nBelow USD 5,000\t0.10% p.a.\r\nUSD 5,000 and above\t3.00% p.a.",
+    "sourceCategory": "Youth & family",
+    "category": "Youth & family"
+  },
+  {
+    "bank": "FTB Bank",
+    "name": "Current Account",
+    "khr": 0,
+    "usd": 0,
+    "date": null,
+    "summary": "Customer can payment by cash or cheaque.",
+    "description": "Minimum On-going Balance\t$500\t2,000,000 Riel\r\nAccount Maintenance Fee\tFree\tFree\r\nAccount Statement Fee (once per month)\tFree\tFree\r\nTransaction Fee via FTB Branches\tFree\tFree\r\nCheque Book Fee \t$10\t40,000 Riel\r\nAccount Closure Fee ($10 if < 6 months)\t$5\tFree\r\nDormancy Fee p.a.\t$5\tFree",
+    "sourceCategory": "In & out account with cheque",
+    "category": "Everyday access"
+  },
+  {
+    "bank": "FTB Bank",
+    "name": "Saving account",
+    "khr": 0.01,
+    "usd": 0.005,
+    "date": null,
+    "summary": "Customer can deposit and withdrawal at any time",
+    "description": "Minimum On-going Balance\tNot required\tNot required\r\nAccount Maintenance Fee\tFree\tFree\r\nAccount Statement Fee (once per month)\tFree\tFree\r\nTransaction Fee via FTB Branches\tFree\tFree\r\nPassbook Fee\t$5\t20,000 Riel\r\nAccount Closure Fee ($10 if < 6 months)\t$5\tFree\r\nDormancy Fee (p.a.)\t$5\tFree",
+    "sourceCategory": "In & Out account",
+    "category": "Everyday access"
+  },
+  {
+    "bank": "FTB Bank",
+    "name": "Fix deposit Account",
+    "khr": 0.04,
+    "usd": 0.0325,
+    "date": null,
+    "summary": "Withdrawal at maturity date",
+    "description": "Minimum opening deposit of $1,000 or the equivalent in Khmer Riel\r\nOpen Savings / Current account for Fixed Deposit interest payment                                                                                                   Maturity interest payment           Monthly interest payment                                                                                                                                                                                                                                                            USD          KHR                                                                                                                                                                                                              1 Month\t1.50%\t2.00%\t-\t-\t-\t-\r\n3 Months\t2.25%\t3.00%\t2.00%\t2.75%\t-\t-\r\n6 Months\t3.00%\t3.75%\t2.75%\t3.50%\t-\t-\r\n9 Months\t3.25%\t4.00%\t3.00%\t3.75%\t-\t-\r\n12 Months\t3.50%\t4.25%\t3.25%\t4.00%\t-\t-\r\n24 Months\t3.75%\t4.50%\t3.50%\t4.25%\t-\t-\r\n36 Months\t3.75%\t4.50%\t-\t-\t3.75%\t4.50%\r\n4 or 5 Years\t3.75%\t4.50%\t-\t-\t3.75%\t4.50%",
+    "sourceCategory": "commitment account",
+    "category": "Term & committed"
+  },
+  {
+    "bank": "Bred Bank",
+    "name": "Build your future Account",
+    "khr": 0.05,
+    "usd": 0.042,
+    "date": null,
+    "summary": "Customer can deposit monthly to reach your goal and  can earn up to 5%",
+    "description": "Period\r\n\r\nKHR Rate %          USD Rate %              3 years\r\n\r\n5.0 %                            4.2 %                                                                                                                                                                                                   Minimum opening balance is USD 10 and the monthly saving amount must be between USD 10 and USD 1,000. Monthly deposits must be made by standing order from a BRED Bank Cambodia account.",
+    "sourceCategory": "Add Monthly",
+    "category": "Goal savings"
+  },
+  {
+    "bank": "Bred Bank",
+    "name": "Saving plus",
+    "khr": 0.005,
+    "usd": 0.005,
+    "date": null,
+    "summary": "Customer can deposit and withdrawal at any time",
+    "description": "Add or withdraw money without penalty at any time\r\nSave in Cambodian Riel​​ ​or US Dollar\r\nTiered interest rates calculated daily, applied monthly\r\nMinimum initial deposit of $5,000\r\nMinimum interest bearing balance of $1,000\r\nEnjoy international standards of security and safety",
+    "sourceCategory": "In & Out account",
+    "category": "Everyday access"
+  },
+  {
+    "bank": "Bred Bank",
+    "name": "Fix term deposit account",
+    "khr": 0.0475,
+    "usd": 0.0475,
+    "date": null,
+    "summary": "Withdrawal at maturity date and can add fund.",
+    "description": "Save for an agreed period from 3 to 36 months\r\nCompetitive interest rates paid monthly or at the end of the term\r\nOpening balance just USD 500\r\nSave in Cambodian Riel, US Dollar or Euro\r\nEnjoy international standards of security and safety\r\nOption to top up capital during your fixed term.",
+    "sourceCategory": "commitment account",
+    "category": "Term & committed"
+  },
+  {
+    "bank": "Vattanac Bank",
+    "name": "Savings Account",
+    "khr": 0.005,
+    "usd": 0.005,
+    "date": null,
+    "summary": "Customer can deposit and withdrawal at any time",
+    "description": "Interest rate per annum\r\n\r\n0.50 % p.a\r\n\r\nInterest payment\r\nThe interest is calculated on a daily basis and paid half yearly.\r\nSubject to 4% withholding tax\r\nMinimum Account Opening Balance\r\nUS$ 10 / 40,000 Riel\r\nMinimum balance\r\nUS$ 1 / 4,000 Riel",
+    "sourceCategory": "In & Out account",
+    "category": "Everyday access"
+  },
+  {
+    "bank": "Vattanac Bank",
+    "name": "Current account",
+    "khr": 0,
+    "usd": 0,
+    "date": null,
+    "summary": "Customer can payment by cash or cheaque.",
+    "description": "Interest payment\r\nN/A\r\nMinimum Account Opening Balance\r\nUS$ 500 / 2M KHR\r\nMinimum balance\r\nN/A\r\nFees and Charges\r\nCheque book, 50 leaves\r\nUS$ 10 / KHR equivalent\r\nCheque returned due to insufficient funds\r\nUS$ 50/ KHR equivalent + clearing charges\r\nCheque returned for other reason/s\r\nBank charges + clearing charges\r\nCertify account balance/audit confirmation\r\nUS$ 10 / KHR equivalent per confirmation\r\nDormant account fee\r\nUS$ 10 / KHR equivalent",
+    "sourceCategory": "In & out account with cheque",
+    "category": "Everyday access"
+  },
+  {
+    "bank": "Vattanac Bank",
+    "name": "Maxi Current",
+    "khr": 0.01,
+    "usd": 0.005,
+    "date": null,
+    "summary": "Customer can payment by cash or cheaque.",
+    "description": "Interest rate\r\n0.50% p.a.\r\n1.00% p.a.\r\nInterest payment\r\nThe interest is credited on a monthly basis.\r\nNo interest is paid if the monthly average balance is below US$ 20,000\r\nSubject to  4% withholding tax\r\nMinimum Account Opening balance\r\nUS$ 20,000 / KHR 80 Million\r\nMinimum balance\r\nUS$ 20,000 / KHR 80 Million\r\nHalf-yearly account maintenance\r\nUS$10 / KHR equivalent",
+    "sourceCategory": "In & out account with cheque",
+    "category": "Everyday access"
+  },
+  {
+    "bank": "Vattanac Bank",
+    "name": "Fix deposit Account",
+    "khr": 0.0335,
+    "usd": 0.0285,
+    "date": null,
+    "summary": "Funds can be placed for a fixed period and interest paid at maturity.",
+    "description": "Term (Online Rate p.a.)         USD           KHR\r\n\r\n1 - 2 Months                        0.85% p.a.      1.10% p.a.\r\n3 - 5 Months                        1.35% p.a.      1.60% p.a.\r\n6 - 8 Months                        2.35% p.a.      2.60 % p.a.\r\n9 - 11 Months                      2.60% p.a.      2.85% p.a.\r\n12 Months                            2.85% p.a.      3.35% p.a.",
+    "sourceCategory": "commitment account",
+    "category": "Term & committed"
+  },
+  {
+    "bank": "Vattanac Bank",
+    "name": "Young Saver account",
+    "khr": 0.0335,
+    "usd": 0.0285,
+    "date": null,
+    "summary": "Withdrawal at maturity date",
+    "description": "Opening account balancea                Saving US$ 1               Fix Deposit US$ 1,000\r\nMinimum balance                                   US$ 10                             US$ 1,000\r\nInterest rate              0.5% higher than the counter rate          0.25% higher than the counter rate\r\nInterest payment\r\nSubject to 4% withholding tax\r\nSubject to 6% withholding tax\r\nFor premature withdrawal, the interest payment is paid on the interest rate of the Savings Account\r\nAge of account holder           Under 18 years old                     Under 18 years old\r\nAccount name:\r\nThe account is in the child’s name, but the parent/ guardian is the signatory.\r\nThe account is in the child’s name, but the parent/ guardian is the signatory.",
+    "sourceCategory": "Youth & family",
+    "category": "Youth & family"
+  },
+  {
+    "bank": "Vattanac Bank",
+    "name": "Senior Citizen Account",
+    "khr": 0.055,
+    "usd": 0.035,
+    "date": null,
+    "summary": "Withdrawal at maturity date",
+    "description": "Term (Online Rate p.a.)            USD                         KHR\r\n1 - 2 Months                             1.50% p.a.             2.00% p.a.\r\n3 - 5 Months                             2.00% p.a.             2.50% p.a.\r\n6 - 8 Months                             3.00% p.a.             3.50% p.a.\r\n9 - 11 Months                           3.25% p.a.             4.50% p.a.\r\n12 Months and above           3.50% p.a.             5.50% p.a.",
+    "sourceCategory": "Youth & family",
+    "category": "Youth & family"
+  },
+  {
+    "bank": "Vattanac Bank",
+    "name": "Flexi Deposit Account",
+    "khr": 0.03,
+    "usd": 0.0275,
+    "date": null,
+    "summary": "Customer can opt for partial withdrawal of your funds without the need to uplift the whole fixed deposit account.",
+    "description": "Minimum Deposit:\r\nUSD: 50,000\r\nKHR: 200,000,000\r\nMinimum Withdrawal\r\nUSD: 10,000\r\nKHR: 40,000,000\r\nMinimum Remaining Balance\r\nUSD: 1,000\r\nKHR: 4,000,000                                                                                                                                                                                                              Counter Interest Rate\r\nTerm                                                USD                                          KHR\r\n12 month                                       2.65% p.a.                              2.90% p.a.\r\nOnline Interest Rate\r\nTerm                                                USD                                   KHR\r\n12 month                                        2.75% p.a.                      3.00% p.a.",
+    "sourceCategory": "commitment account",
+    "category": "Term & committed"
+  },
+  {
+    "bank": "CIMB Bank",
+    "name": "Saving Plus Account",
+    "khr": 0.01,
+    "usd": 0.005,
+    "date": null,
+    "summary": "Customer can deposit and withdrawal at any time",
+    "description": "Annual fee\tFree\r\nLocal money transfer within CIMB Bank PLC\tWaive\r\nATM annual fee\tUSD6.00\r\nClosing of Account (within 6 months of opening)\tUSD10.00\r\nReplacement of Lost / Spoilt Passbook\tUSD5.00\r\nDormancy fee (per month)\tUSD5.00",
+    "sourceCategory": "In & Out account",
+    "category": "Everyday access"
+  },
+  {
+    "bank": "CIMB Bank",
+    "name": "Fix deposit Account",
+    "khr": 0.06,
+    "usd": 0.035,
+    "date": null,
+    "summary": "Withdrawal at maturity date",
+    "description": "Tenure\tMaturity\tQuarterly\tMonthly\tWeekly\r\n1 Month\t1.50%\tN/A\tN/A\tN/A\r\n3 Months\t2.75%\tN/A\t2.55%\t2.50%\r\n6 Months\t3.25%\t3.10%\t3.05%\t3.00%\r\n9 Months\t3.35%\r\n3.20%\t3.15%\t3.10%\r\n12 Months\t3.50%\t3.35%\t3.30%\t3.25%                                                                                                                                                Minimum initial deposit of USD 500",
+    "sourceCategory": "commitment account",
+    "category": "Term & committed"
+  },
+  {
+    "bank": "CIMB Bank",
+    "name": "Foreign Currency Account",
+    "khr": 0,
+    "usd": 0,
+    "date": null,
+    "summary": "Make it easier to deposit or withdraw using USD cash, transfer between accounts or via remittances services.",
+    "description": "he flexibility to transact in any of these currencies:\r\n\r\nBritish Pound (GBP), Japanese Yen (JPY), Australian Dollar (AUD), New Zealand Dollar (NZD), EURO (EUR), Singapore Dollar (SGD), Thai Baht (THB), Chinese Yuan (CNH)                                                                                                                                    National Identification Documents (NID)/Identity Document issued by an official authority/Passport of all authorized signatories, Directors, shareholders, and Partners, where applicable.\r\nBoard resolution, Business License, Business Registration Certificate, Articles of Memorandum and Patent.\r\nInitial deposit required at a minimum amount of USD 500 equivalent.",
+    "sourceCategory": "In & Out account",
+    "category": "Everyday access"
+  },
+  {
+    "bank": "CIMB Bank",
+    "name": "Foreign Currency Fixed Deposit account",
+    "khr": "Negotiation",
+    "usd": "Negotiation",
+    "date": null,
+    "summary": "Withdrawal at maturity date",
+    "description": "Available for individuals, both residents and non-residents aged 18 years and above. To apply, please bring the following documents to your nearest CIMB Bank branch:\r\n\r\nNational Identification Document (NID)/Identity Document Issued by an official authority/Passport & Work Permit (for foreigners)\r\n\r\nMinimum initial deposit of USD 500.",
+    "sourceCategory": "commitment account",
+    "category": "Term & committed"
+  },
+  {
+    "bank": "CIMB Bank",
+    "name": "Smart  Saving Account",
+    "khr": 0.0325,
+    "usd": 0.0325,
+    "date": null,
+    "summary": "Customer can deposit and withdrawal at any time",
+    "description": "A savings account that lets you save, access, and transact your money whenever you want. With the competitive interest rates, the Smart Savings Account offers a rate of 3.25% per annum.                                                                      <=USD3,000USD\t               3.25%\r\n> USD3,000                           \t0.50%",
+    "sourceCategory": "In & Out account",
+    "category": "Everyday access"
+  },
+  {
+    "bank": "CIMB Bank",
+    "name": "Smart Payroll Account",
+    "khr": 0.0325,
+    "usd": 0.0325,
+    "date": null,
+    "summary": "Access your account anytime through our mobile app, withdraw cash at any ATM nationwide with zero fees via CSS",
+    "description": "Enjoy seamless transactions and maximize your savings with an attractive 3.25% p.a. interest rate. Access your account anytime through our mobile app, withdraw cash at any ATM nationwide with zero fees via CSS, and save at the highest rates—all in one convenient account.                                                                                                                                                                                <=USD3,000USD\t3.25%\r\n> USD3,000\t0.50%",
+    "sourceCategory": "In & Out account",
+    "category": "Everyday access"
+  },
+  {
+    "bank": "CIMB Bank",
+    "name": "Prime current Account",
+    "khr": 0.0325,
+    "usd": 0.0325,
+    "date": null,
+    "summary": "Earn 3.25% p.a for amount of up to USD10,000. For deposit from USD10,001, the interest rate is 1.25% p.a.",
+    "description": "Free oversea transfer up to USD5,000 equivalent* per day to regional CIMB Bank branches\r\nCompetitive offer for oversea fund transfer at 0.15% + USD15 cable fee\r\nATM cash withdrawal up to USD4,000 per day\r\nFree CSS cash withdrawal across the country\r\nFree Bakong fund transfer up to USD50,000 per day\r\nConvenient Mobile Banking\r\nFirst-year fee waiver of CIMB Prime ATM fee                                                                                                                                                  USD 0 to USD 10,000\t3.25%\r\n> USD 10,000\t1.25%\r\nKHR 0 to KHR 40,000,000\t3.25%\r\n> KHR 40,000,000\t1.25%                                                                                                                                                                              You can become a Prime member when you open and maintain a minimum in Prime Current Account:\r\n\r\nUSD5,000 or \r\nKHR20,000,000",
+    "sourceCategory": "In & out account with cheque",
+    "category": "Everyday access"
+  }
+];
+const categories = ['All accounts', 'Everyday access', 'Goal savings', 'Youth & family', 'Term & committed', 'Notice & restricted', 'Special purpose'];
+const state = {category:'All accounts', bank:'all', query:'', sort:'rate'};
+const bankLogos = {'Woori bank':'logos/woori.png','Phillip bank':'logos/phillip.svg','Acleda Bank':'logos/acleda.png','AMK Bank':'logos/amk.svg','Canadian Bank':'logos/canadia-bank.png','KB Prasac Bank':'logos/kb-prasac-bank.svg','RHB Bank':'logos/rhb-bank.svg','Wing Bank':'logos/wing-bank.svg','FTB Bank':'logos/ftb-bank.svg','Bred Bank':'logos/bred-bank.svg','Vattanac Bank':'logos/vattanac-bank.svg','CIMB Bank':'logos/cimb-bank.svg'};
+const bankLabels = {'Canadian Bank':'Canadia Bank'};
+const bankLabel = name => bankLabels[name] || name;
+const categoryList = document.getElementById('category-list');
+const grid = document.getElementById('account-grid');
+const esc = value => String(value ?? '').replace(/[&<>"']/g, ch => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
+const banks = [...new Set(ACCOUNTS.map(a => a.bank))].sort((a,b)=>bankLabel(a).localeCompare(bankLabel(b)));
+banks.forEach(name => { const option=document.createElement('option'); option.value=name; option.textContent=bankLabel(name); document.getElementById('bank').append(option); });
+document.getElementById('bank-strip').innerHTML=banks.map(name=>`<div class="bank-brand-pill"><img src="${bankLogos[name]}" alt="${esc(bankLabel(name))} logo" class="bank-strip-logo"><span>${esc(bankLabel(name))}</span></div>`).join('');
+categories.forEach((name,i)=>{const button=document.createElement('button');button.className='category-chip'+(i===0?' active':'');button.type='button';button.textContent=name;button.addEventListener('click',()=>{state.category=name;categoryList.querySelectorAll('button').forEach((el,j)=>el.classList.toggle('active',i===j));render()});categoryList.append(button)});
+document.getElementById('bank').addEventListener('change',e=>{state.bank=e.target.value;render()});
+document.getElementById('search').addEventListener('input',e=>{state.query=e.target.value.toLowerCase().trim();render()});
+document.getElementById('sort').addEventListener('change',e=>{state.sort=e.target.value;render()});
+document.getElementById('clear-filters').addEventListener('click',()=>{state.category='All accounts';state.bank='all';state.query='';state.sort='rate';document.getElementById('bank').value='all';document.getElementById('search').value='';document.getElementById('sort').value='rate';categoryList.querySelectorAll('button').forEach((el,i)=>el.classList.toggle('active',i===0));render()});
+function rate(value){if(typeof value==='string')return esc(value);if(typeof value!=='number')return '—';const pct=value*100;return Math.abs(pct-Math.round(pct))<1e-8?`${Math.round(pct)}%`:`${pct.toFixed(2)}%`}
+function card(a,i){const id=`description-${i}`;const details=esc(a.description).replace(/\n/g,'<br>');const updated=a.date?`<span class="rate-date">Date in sheet: ${esc(a.date)}</span>`:'';const summary=esc(a.summary||'No summary provided in the source sheet.');const label=bankLabel(a.bank);return `<article class="account-card"><div class="card-top"><span class="bank-identity"><img src="${bankLogos[a.bank]}" alt="" class="account-logo"><span class="bank-name">${esc(label)}</span></span><span class="category-tag">${esc(a.category)}</span></div><h3>${esc(a.name)}</h3><div class="rates"><div class="rate-box"><span class="rate-currency">KHR rate</span><span class="rate-value">${rate(a.khr)} <small>p.a.</small></span></div><div class="rate-box"><span class="rate-currency">USD rate</span><span class="rate-value">${rate(a.usd)} <small>p.a.</small></span></div></div>${updated}<p class="card-summary">${summary}</p><p class="card-description" id="${id}">${details||'No product details provided in the source sheet.'}</p><button class="detail-toggle" aria-expanded="false" aria-controls="${id}">Product details <span aria-hidden="true">↗</span></button></article>`}
+function render(){let items=ACCOUNTS.filter(a=>(state.category==='All accounts'||a.category===state.category)&&(state.bank==='all'||a.bank===state.bank)&&(!state.query||`${a.bank} ${bankLabel(a.bank)} ${a.name} ${a.summary} ${a.description} ${a.category}`.toLowerCase().includes(state.query)));if(state.sort==='name')items.sort((a,b)=>a.name.localeCompare(b.name));else if(state.sort==='bank')items.sort((a,b)=>bankLabel(a.bank).localeCompare(bankLabel(b.bank))||a.name.localeCompare(b.name));else items.sort((a,b)=>Math.max(b.khr||0,b.usd||0)-Math.max(a.khr||0,a.usd||0));document.getElementById('result-count').textContent=`${items.length} ${items.length===1?'account':'accounts'}`;grid.innerHTML=items.map(card).join('');document.getElementById('empty-state').hidden=items.length!==0;grid.hidden=items.length===0;grid.querySelectorAll('.detail-toggle').forEach(button=>button.addEventListener('click',()=>{const expanded=button.getAttribute('aria-expanded')==='true';button.setAttribute('aria-expanded',String(!expanded));button.closest('.account-card').classList.toggle('expanded',!expanded);button.innerHTML=expanded?'Product details <span aria-hidden="true">↗</span>':'Hide details <span aria-hidden="true">↙</span>'}))}
+document.querySelector('.hero-meta span').textContent=`${ACCOUNTS.length} accounts`;
+document.querySelectorAll('.hero-meta span')[1].textContent=`${banks.length} banks`;
+render();
+
+</script>
+</body>
+</html>
